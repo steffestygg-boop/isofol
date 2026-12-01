@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T08:40:09+00:00",
-  "feed": "Google News RSS – search results, not independently verified",
+  "updated_at": "2026-12-01T09:40:30+01:00",
+  "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
       "title": "Isofol Medical aktie 2026/2027: blandad signal - TradeDesk.dk",
@@ -9,10 +9,34 @@
       "source": "TradeDesk.dk"
     },
     {
+      "date": "2026-11-27",
+      "title": "Isofol får toppgaranti på 16,5 Mkr för TO2",
+      "url": "https://mfn.se/a/isofol-medical/isofol-har-erhallit-toppgarantiatagande-avseende-nyttjande-av-teckningsoptioner-av-serie-to2",
+      "source": "Isofol Medical",
+      "summary": "ABG Sundal Collier ASA har lämnat en toppgaranti på 16,5 Mkr. Med teckningsåtaganden och Solasias avsiktsförklaring omfattas cirka 24,3 Mkr, motsvarande 64 % av möjlig bruttolikvid.",
+      "verified": true
+    },
+    {
       "title": "Isofols vd kommenterar samarbetet med Lonza inom cerebral folatbrist - Biostock",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFV5M3QxN0gwbG5Bdi1JcnBMMGYtWUdVS2w2WnYwYWpybkpONnNCaVFnWnEwcXQ5MVpyRFQ0OUZTVW44TFNkTy1hSjBKd2ctdnF3eWZqTFE2V0xSR0NwWDJVaHNKSU9BbXBnZmlvUHcxM0VnamhHZGZSNy1BTF9hTURTS2pRNnRHeVpsRkxDOEtkbFFNelpyX254bEtsQQ?oc=5",
       "date": "2026-11-26",
       "source": "Biostock"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Isofol och Lonza utvärderar ny formulering vid cerebral folatbrist",
+      "url": "https://mfn.se/a/isofol-medical/isofol-inleder-samarbete-med-lonza-for-utveckling-av-en-ny-spraytorkad-formulering-av-arfolitixorin-for-cerebral-folatbrist",
+      "source": "Isofol Medical",
+      "summary": "Lonza undersöker om arfolitixorin kan spraytorkas. Projektet är prekliniskt och syftar till enklare administrering och bättre leverans till hjärnan.",
+      "verified": true
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Isofol redovisar ägarnas åtaganden och Solasias avsikt för TO2",
+      "url": "https://mfn.se/a/isofol-medical/isofol-har-erhallit-teckningsataganden-fran-storagare-styrelse-och-ledning-avseende-nyttjande-av-teckningsoptioner-av-serie-to2",
+      "source": "Isofol Medical",
+      "summary": "Storägare, styrelse och ledning har åtagit sig att teckna för cirka 5,83 Mkr. Solasia har meddelat sin avsikt att teckna för cirka 1,98 Mkr.",
+      "verified": true
     }
   ]
 }

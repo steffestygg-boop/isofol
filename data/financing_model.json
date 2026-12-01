@@ -33,7 +33,13 @@
       "full_exercise_press_release_approx_msek": 37.7,
       "gross_amount_discrepancy": "Pressmeddelandet anger cirka 37,7 miljoner kr vid full teckning, medan 39 863 928 × 0,95 = 37,8707316 miljoner kr (cirka 37,9). Webbplatsen visar den aritmetiska uträkningen och noterar avvikelsen.",
       "last_trading_day": "2026-11-26",
-      "anticipated_outcome_announcement_date": "2026-12-01"
+      "anticipated_outcome_announcement_date": "2026-12-01",
+      "top_guarantee": {
+        "amount_msek": 16.5,
+        "fee_percent": 9,
+        "source_url": "https://mfn.se/a/isofol-medical/isofol-har-erhallit-toppgarantiatagande-avseende-nyttjande-av-teckningsoptioner-av-serie-to2",
+        "note": "ABG Sundal Collier ASA har lämnat en toppgaranti på 16,5 Mkr. Med teckningsåtaganden och Solasias avsiktsförklaring omfattas cirka 24,3 Mkr, motsvarande 64 % av möjlig bruttolikvid. Garantiersättningen är 9 % av garantibeloppet, cirka 1,49 Mkr kontant. Om garantin tas i anspråk tecknar ABG aktier i en riktad emission till 0,95 kr per aktie."
+      }
     },
     "other_context": [
       "Fas Ib/II-programmet går mot utökad fas II med 15–20 kliniker i flera europeiska länder och planerad japansk bridging med Solasia. En sådan utvidgning kan innebära större framtida kostnader än historiskt kassaflöde.",
