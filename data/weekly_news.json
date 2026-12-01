@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-01T09:43:47+01:00",
+  "updated_at": "2026-12-01T09:46:38+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,13 +12,13 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-01",
-      "generated_at": "2026-12-01T09:43:47+01:00",
+      "generated_at": "2026-12-01T09:46:38+01:00",
       "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 3 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [],
       "updates": [
         {
           "title": "Emissionsbarometern uppdaterad",
-          "detail": "Jämfört med förra veckoutgåvan: 3 mån 10,4 % (+0,2 procentenheter); 6 mån 24,0 % (+0,3 procentenheter); 12 mån 53,7 % (+0,4 procentenheter).",
+          "detail": "Jämfört med förra veckoutgåvan: 3 mån 10,4 % (+0,2 procentenheter); 6 mån 24,1 % (+0,4 procentenheter); 12 mån 53,7 % (+0,4 procentenheter).",
           "kind": "finansiering"
         },
         {
@@ -36,17 +36,17 @@
       "omitted_events": 0,
       "finance_snapshot": {
         "risk_3": 10.4,
-        "risk_6": 24.0,
+        "risk_6": 24.1,
         "risk_12": 53.7,
-        "risk_as_of": "2026-11-30T09:59:48+01:00",
+        "risk_as_of": "2026-12-01T09:43:38+01:00",
         "emission_status": "",
         "explanation": "Lägesbild vid sammanställningen, inte ett påstående om att siffrorna offentliggjordes denna vecka."
       },
       "snapshot": {
         "risk_3": 10.4,
-        "risk_6": 24.0,
+        "risk_6": 24.1,
         "risk_12": 53.7,
-        "risk_as_of": "2026-11-30T09:59:48+01:00",
+        "risk_as_of": "2026-12-01T09:43:38+01:00",
         "model_version": "1.2.0-partner-dd-process",
         "model_fingerprint": "512b8c104be21f01",
         "emission_status": "",
