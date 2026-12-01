@@ -3,6 +3,7 @@
 <link rel="stylesheet" href="./assets/overview.css">
 <script src="./assets/valuation.js"></script>
 <script src="./assets/navigation.js" defer></script>
+<script src="./assets/news.js" defer></script>
 <script src="./assets/week.js" defer></script>
 <style>.valuation-chart-panel svg{display:block;width:100%;height:auto}.valuation .valuation-chart-panel{background:#121f2b;border-radius:12px;padding:12px}.valuation-header,.valuation-legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.valuation-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.chart-table{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.chart-tile{background:var(--wash);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:12px;text-align:left;cursor:pointer}.chart-tile small,.chart-tile strong{display:block;color:inherit}.chart-tile strong{font-size:1.4rem}.valuation-point{cursor:pointer}</style>
 </head><body class="desk">
@@ -1322,7 +1323,7 @@ document.querySelector('[data-track="all"]').addEventListener('click',()=>{
  selected.clear();tracks.forEach(x=>selected.add(x[0]));renderTimeline();
 });
 renderTimeline();
-(async()=>{const ns=document.getElementById('news-status');try{const r=await fetch('./data/news.json',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();const items=(d.items||[]).filter(item=>/isofol/i.test(item.title||'')).sort((a,b)=>{const ta=Date.parse(a.date||'');const tb=Date.parse(b.date||'');return (Number.isFinite(tb)?tb:-Infinity)-(Number.isFinite(ta)?ta:-Infinity)});latestItems=items;ns.textContent=items.length?'Senast hämtat: '+new Date(d.updated_at).toLocaleString('sv-SE')+' · '+items.length+' rubriker':'Inga nyheter ännu.';const host=document.getElementById('news');const present=new Set([...host.querySelectorAll('a')].map(a=>a.href));for(const item of items){if(present.has(item.url))continue;present.add(item.url);if(!/^https:\/\//.test(item.url))continue;function card(){const c=document.createElement('article');c.className='news-card';const s=document.createElement('small');s.textContent=[item.date,item.source].filter(Boolean).join(' · ');const heading=document.createElement('h3');heading.textContent=item.title;const a=document.createElement('a');a.href=item.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Läs originalartikeln ↗';c.dataset.date=item.date;c.append(s,heading);if(item.summary){const p=document.createElement('p');p.textContent=item.summary;c.append(p)}c.append(a);return c}host.append(card());}host.append(...[...host.children].sort((a,b)=>b.dataset.date.localeCompare(a.dataset.date)));}catch(e){ns.textContent='Kunde inte läsa nyhetsflödet.';}})();
+document.addEventListener('news-loaded', event=>{latestItems=event.detail;});
 
 
 function initTO2(){

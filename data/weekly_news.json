@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-01T11:38:43+01:00",
+  "updated_at": "2026-12-01T11:44:37+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-01",
-      "generated_at": "2026-12-01T11:38:43+01:00",
+      "generated_at": "2026-12-01T11:44:34+01:00",
       "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 3 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [],
       "updates": [
@@ -421,9 +421,9 @@
         "baseline_date": "2026-11-27",
         "baseline": 0.958,
         "latest_date": "2026-12-01",
-        "latest": 0.93,
-        "change_sek": -0.028,
-        "change_percent": -2.92,
+        "latest": 0.926,
+        "change_sek": -0.032,
+        "change_percent": -3.34,
         "source_url": "https://finance.yahoo.com/quote/ISOFOL.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
@@ -450,22 +450,27 @@
           "details": "Garantiersättningen är 9 % av garantibeloppet, cirka 1,49 Mkr kontant. Om garantin tas i anspråk tecknar ABG aktier i en riktad emission till 0,95 kr per aktie.",
           "editorial_verified": true,
           "key_facts": [],
-          "importance": ""
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Isofol Medical erhåller toppgaranti på 16,5 miljoner från ABG Sundal Collier för TO2",
-          "category": "Emission och finansiering",
-          "summary": "",
-          "source": "Börsvärlden",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVV3OGQ0Tk53X24tZ01aSkh4bHAwbklmTTMydmh0S05femtBeDFSTFNWZDg3VEZUaVZWQUFxODQ3YWhpQmNMeFh1OEptLWtsbktiVmpxcERPOVowd193QzFLRF9rUEtmS1FDU0dCZm1FYVNEVTVfeVJmSDhZU2Q3SnA4Y210TE5Ib2ZkS1FYLThqMFp0bEtyNUpEampMeHoxb3B6eGpOMnJoNGFNbDh2OHEyNnFUV2lZRTB2bw?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "",
           "importance": "",
-          "key_facts": [],
-          "editorial_verified": false
+          "sources": [
+            {
+              "url": "https://mfn.se/a/isofol-medical/isofol-har-erhallit-toppgarantiatagande-avseende-nyttjande-av-teckningsoptioner-av-serie-to2",
+              "title": "Isofol får toppgaranti på 16,5 Mkr för TO2",
+              "source": "Isofol Medical",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVV3OGQ0Tk53X24tZ01aSkh4bHAwbklmTTMydmh0S05femtBeDFSTFNWZDg3VEZUaVZWQUFxODQ3YWhpQmNMeFh1OEptLWtsbktiVmpxcERPOVowd193QzFLRF9rUEtmS1FDU0dCZm1FYVNEVTVfeVJmSDhZU2Q3SnA4Y210TE5Ib2ZkS1FYLThqMFp0bEtyNUpEampMeHoxb3B6eGpOMnJoNGFNbDh2OHEyNnFUV2lZRTB2bw?oc=5",
+              "title": "Isofol Medical erhåller toppgaranti på 16,5 miljoner från ABG Sundal Collier för TO2",
+              "source": "Börsvärlden",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "isofol får toppgaranti på 16 5 mkr för to2",
+            "isofol har erhållit toppgarantiåtagande avseende nyttjande av teckningsoptioner av serie to2",
+            "isofol has received a top guarantee commitment for the exercise of warrants of series to2",
+            "isofol medical erhåller toppgaranti på 16 5 miljoner från abg sundal collier för to2"
+          ]
         },
         {
           "date": "2026-11-26",
@@ -480,22 +485,28 @@
           "details": "",
           "editorial_verified": true,
           "key_facts": [],
-          "importance": ""
-        },
-        {
-          "date": "2026-11-26",
-          "title": "Isofols vd kommenterar samarbetet med Lonza inom cerebral folatbrist",
-          "category": "Partner och avtal",
-          "summary": "",
-          "source": "Biostock",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSFV5M3QxN0gwbG5Bdi1JcnBMMGYtWUdVS2w2WnYwYWpybkpONnNCaVFnWnEwcXQ5MVpyRFQ0OUZTVW44TFNkTy1hSjBKd2ctdnF3eWZqTFE2V0xSR0NwWDJVaHNKSU9BbXBnZmlvUHcxM0VnamhHZGZSNy1BTF9hTURTS2pRNnRHeVpsRkxDOEtkbFFNelpyX254bEtsQQ?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "",
           "importance": "",
-          "key_facts": [],
-          "editorial_verified": false
+          "sources": [
+            {
+              "url": "https://mfn.se/a/isofol-medical/isofol-inleder-samarbete-med-lonza-for-utveckling-av-en-ny-spraytorkad-formulering-av-arfolitixorin-for-cerebral-folatbrist",
+              "title": "Isofol och Lonza utvärderar ny formulering vid cerebral folatbrist",
+              "source": "Isofol Medical",
+              "language": "sv"
+            },
+            {
+              "url": "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/",
+              "title": "Isofol om Lonza-samarbetet och studiebeskeden under 2027",
+              "source": "BioStock · sponsrad vd-intervju",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "isofol enters collaboration with lonza to develop a new spray dried formulation of arfolitixorin for cerebral folate deficiency",
+            "isofol inleder samarbete med lonza för utveckling av en ny spraytorkad formulering av arfolitixorin för cerebral folatbrist",
+            "isofol och lonza utvärderar ny formulering vid cerebral folatbrist",
+            "isofol om lonza samarbetet och studiebeskeden under 2027",
+            "isofols vd kommenterar samarbetet med lonza inom cerebral folatbrist"
+          ]
         },
         {
           "date": "2026-11-26",
@@ -510,7 +521,18 @@
           "details": "",
           "importance": "",
           "key_facts": [],
-          "editorial_verified": false
+          "editorial_verified": false,
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wT0pfR185SDNDQ2NSVEdZQ1lDQVhqSm9GV0RnZHVEamFqRXF4aElHdGItdWF6NDBOUFJFbmQ3U3NBRzMtdUM2VmxFM18zN3R0ZFpEU2Z3Z0ZfVlRTeHpma1djYVdtS0tqVlY3T2tTRG8?oc=5",
+              "title": "Vd-intervju Isofol november 2026",
+              "source": "DI",
+              "language": ""
+            }
+          ],
+          "match_titles": [
+            "vd intervju isofol november 2026"
+          ]
         },
         {
           "date": "2026-11-24",
@@ -525,22 +547,27 @@
           "details": "",
           "editorial_verified": true,
           "key_facts": [],
-          "importance": ""
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Isofol Medical har säkrat 7,8 miljoner kronor i teckningsåtaganden",
-          "category": "Övrigt",
-          "summary": "",
-          "source": "Börsvärlden",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZklNdkhmR3JzS3ZPbmNQM2JxaWhDMmJDOENxTUhLaFc3ZzRQZTRjdEdSTFlMbnFNR2xlRlRMaDFQVVc2NzVHNTZpQ1RPc3NQMTlyRFdtT18wb0F0aC05dUpKeVVTWG5GUmJ0M2RkTnZQTy1kQzNIejZEQjhSNF83eEhVdUp6N2x4LU1VMWtlTFphVzBXTGttMlpiRjdCRmxvdGZaQg?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "",
           "importance": "",
-          "key_facts": [],
-          "editorial_verified": false
+          "sources": [
+            {
+              "url": "https://mfn.se/a/isofol-medical/isofol-har-erhallit-teckningsataganden-fran-storagare-styrelse-och-ledning-avseende-nyttjande-av-teckningsoptioner-av-serie-to2",
+              "title": "Isofol redovisar ägarnas åtaganden och Solasias avsikt för TO2",
+              "source": "Isofol Medical",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZklNdkhmR3JzS3ZPbmNQM2JxaWhDMmJDOENxTUhLaFc3ZzRQZTRjdEdSTFlMbnFNR2xlRlRMaDFQVVc2NzVHNTZpQ1RPc3NQMTlyRFdtT18wb0F0aC05dUpKeVVTWG5GUmJ0M2RkTnZQTy1kQzNIejZEQjhSNF83eEhVdUp6N2x4LU1VMWtlTFphVzBXTGttMlpiRjdCRmxvdGZaQg?oc=5",
+              "title": "Isofol Medical har säkrat 7,8 miljoner kronor i teckningsåtaganden",
+              "source": "Börsvärlden",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "isofol har erhållit teckningsåtaganden från storägare styrelse och ledning avseende nyttjande av teckningsoptioner av serie to2",
+            "isofol has received subscription commitments from major shareholders board members and management regarding the exercise of warrants of series to2",
+            "isofol medical har säkrat 7 8 miljoner kronor i teckningsåtaganden",
+            "isofol redovisar ägarnas åtaganden och solasias avsikt för to2"
+          ]
         }
       ],
       "updates": [
@@ -970,7 +997,7 @@
       "start": "2026-11-16",
       "end": "2026-11-22",
       "generated_at": "2026-11-22T09:50:12+01:00",
-      "intro": "En framträdande nyhetsrubrik: TO2-handel: lösenpris 0,95 kr, nyttjande 16–30 nov. Innehållet i artikeln behöver kontrolleras mot originalkällan. Dessutom finns 3 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
+      "intro": "En framträdande nyhetsrubrik: Isofol presenterade studieupplägget för fas II på investerarträff. Innehållet i artikeln behöver kontrolleras mot originalkällan. Dessutom finns 3 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
           "date": "2026-11-20",
@@ -985,7 +1012,18 @@
           "details": "",
           "importance": "",
           "key_facts": [],
-          "editorial_verified": false
+          "editorial_verified": false,
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUk0MzZnV0xEQk9WVUdNRUV2ay1QaXZVUGhxWk9fWnlrTnlWd0VwNmVWaXRPMGM2ZUVkOUdDdWhWYnBSM055UlRvNm1LY0VfZ0I2VWY1Sl9taDN3ZHlGcHAxV1ZucVcyZ0toNHBNdlZtNXNwTWN0bERYUEpqM3JyZkRWWXNVN20tOEpGaXpWallSdmU0cWR4VE1R?oc=5",
+              "title": "Isofol presenterade studieupplägget för fas II på investerarträff",
+              "source": "Biostock",
+              "language": "sv"
+            }
+          ],
+          "match_titles": [
+            "isofol presenterade studieupplägget för fas ii på investerarträff"
+          ]
         },
         {
           "date": "2026-11-20",
@@ -1001,64 +1039,19 @@
           "details": "",
           "importance": "",
           "key_facts": [],
-          "editorial_verified": false
-        },
-        {
-          "date": "2026-11-16",
-          "title": "TO2-handel: lösenpris 0,95 kr, nyttjande 16–30 nov",
-          "category": "Emission och finansiering",
-          "summary": "Isofols TO2 kan lösas in för 0,95 kr per aktie under 16–30 november. Maximalt 39 863 928 nya aktier kan tecknas, vilket matematiskt motsvarar cirka 37,9 Mkr brutto.",
-          "source": "Aktiellt",
-          "url": "https://mfn.se/a/isofol-medical/teckningskursen-for-teckningsoptioner-av-serie-to2-i-isofol-har-faststallts-till-0-95-sek-och-nyttjandeperioden-inleds-den-16-november-2026",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "Finwires text från den 16 november återger de redan offentliggjorda villkoren från Isofols pressmeddelande den 13 november. Det är alltså ingen ny prisändring den 16 november. Utfallet beror på hur många optionsinnehavare som faktiskt tecknar och betalar.",
-          "importance": "Villkoren är fastställda, men den maximala likviden är inte säkerställd.",
-          "key_facts": [
-            "Teckningskurs: 0,95 kr",
-            "Nyttjandeperiod: 16–30 november",
-            "Maximalt antal nya aktier: 39 863 928",
-            "Maximal bruttolikvid enligt multiplikation: cirka 37,9 Mkr"
+          "editorial_verified": false,
+          "sources": [
+            {
+              "url": "https://mfn.se/a/isofol-medical/isofol-presenterar-pa-kommande-investerarmoten-i-december",
+              "title": "Isofol presenterar på kommande investerarmöten i december",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
+            }
           ],
-          "additional_source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZMzVHVUZkWFA2UWlCUExBNWRBSUJadTdKRm1WLThpR1U2R3BoNjVQaktZZTZNOWFaUkZtQXpPSUVZYXF0Ukk0Tk5oWW53TVFaRlNSWFRqZGl1WWxlLXpB?oc=5",
-          "editorial_verified": true
-        },
-        {
-          "date": "2026-11-16",
-          "title": "Isofol Medical har spikat lösenpris för teckningsoptioner till 0,95 kronor per aktie",
-          "category": "Emission och finansiering",
-          "summary": "",
-          "source": "Börsvärlden",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVlnNnlqeFM4U1FlUWJwVDdyRU4tb2J4NnkzMkh1RkRNQkNXa3U4ZW5Bc3hnVWVQdy1mbTdFODFOV1N4SXM1LWsxeFZwVENWM25zZHZRUlZvWjBIWFlVMXVnUHQ3WU14QzkzWlFOT3pmSXU1R2JvcHlsTzF3OEdiSHRnU3ZIRmM2Xy1xYjFtU2FjNXJneEUwTlgtNlBVYVdxS0Nla21vcC13S3kyNUFkWllvaDJVdFo2TlpuXw?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "",
-          "importance": "",
-          "key_facts": [],
-          "editorial_verified": false
-        },
-        {
-          "date": "2026-11-16",
-          "title": "ABG: riskjusterat Isofol-värde höjs till 2,10 kr",
-          "category": "Studie och resultat",
-          "summary": "ABG höjer sitt riskjusterade värde från 1,80 till 2,10 kr efter Q3. Optimistiskt scenario höjs från 10,50 till 11,00 kr, medan negativt scenario ligger kvar på 0,10 kr.",
-          "source": "Börsvärlden",
-          "url": "https://cr.abgsc.com/foretag/isofol-medical/Equity-research/2026/11/isofol-medical---clinical-momentum-builds-ahead-of-phase-2/",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "ABG lyfter tidiga kliniska signaler från fas Ib och lägre kostnader än väntat. Analytikern ser fas II-start tidigt i Q1 2027 och anser att de kvarvarande kliniska och finansiella riskerna fortfarande är betydande.",
-          "importance": "Detta är en extern modellvärdering, inte ett garanterat kursmål eller bevis på effekt i randomiserad fas II.",
-          "key_facts": [
-            "Riskjusterat: 1,80 → 2,10 kr",
-            "Optimistiskt scenario: 10,50 → 11,00 kr",
-            "Negativt scenario: oförändrat 0,10 kr",
-            "Fas II-start i ABG:s modell: tidigt Q1 2027"
-          ],
-          "additional_source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYUR5TTIyaGpuMzFybzBYbWRpVkliN3Y0YkpwaFJrTFJLeEtuQVA3U0Jmc2M3RHhfX2cxcm5iMm1TblZNSTRuUnNmRGRVU05BUE95elBTTHRkX1Q3SWdqWFZFdTl6SExTTjZXU0lfVTQwOTUzbGxzZzFqX3puZ21yWFo2WHRGWUNSS18xTmFIa1JDcXZjRV95TXEyZnRkUQ?oc=5",
-          "editorial_verified": true
+          "match_titles": [
+            "isofol presenterar på kommande investerarmöten i december",
+            "isofol to present at upcoming investor meetings in december"
+          ]
         }
       ],
       "updates": [
@@ -1457,69 +1450,44 @@
       "start": "2026-11-09",
       "end": "2026-11-15",
       "generated_at": "2026-11-16T11:38:23+01:00",
-      "intro": "Veckans tydligaste källanknutna besked: TO2: lösenpris 0,95 kr – möjlig likvid 37,9 Mkr.",
+      "intro": "En framträdande nyhetsrubrik: ABG höjer sitt riskjusterade värde för Isofol till 2,10 kr. Innehållet i artikeln behöver kontrolleras mot originalkällan.",
       "events": [
         {
           "date": "2026-11-15",
-          "title": "ABG: riskjusterat värde höjs 1,80 → 2,10 kr",
-          "category": "Rapport och ekonomi",
-          "summary": "ABG höjer sitt riskjusterade scenario från 1,80 till 2,10 kr (+16,7 %). Bull Case höjs 10,50 → 11,00 kr; Bear Case kvar på 0,10 kr.",
-          "source": "Dokumenterad milstolpe",
-          "url": "https://cr.abgsc.com/foretag/isofol-medical/Equity-research/2026/11/isofol-medical---clinical-momentum-builds-ahead-of-phase-2/",
-          "verified": true,
-          "origin": "milstolpe",
-          "source_note": "Manuellt källgranskad post",
-          "details": "I analysen den 15 november lyfter ABG tidiga kliniska effektsignaler i fas Ib, lägre Q3-kostnader och minskad antagen utspädning. Q3:s rörelsekostnader var 13 Mkr mot ABG:s prognos på 16 Mkr. Samtidigt flyttar ABG utvecklingsplanen cirka sex månader jämfört med sin tidigare modell och räknar med fas II-start tidigt i Q1 2027.",
-          "importance": "Det riskjusterade värdet är ett modellscenario, inte en traditionell tolvmånadersriktkurs eller garanti för framtida aktiekurs.",
-          "key_facts": [
-            "Scenario B (riskjusterat): 1,80 → 2,10 kr",
-            "Scenario C (optimistiskt): 10,50 → 11,00 kr",
-            "Scenario A (negativt): 0,10 kr, oförändrat",
-            "Fas II-start enligt ABG: tidigt Q1 2027",
-            "Rörelsekostnader Q3: 13 Mkr (ABG-prognos 16 Mkr)"
-          ],
-          "editorial_verified": true
-        },
-        {
-          "date": "2026-11-13",
-          "title": "TO2: lösenpris 0,95 kr – möjlig likvid 37,9 Mkr",
-          "category": "Emission och finansiering",
-          "summary": "Lösenpriset fastställdes till 0,95 kr. Alla 39 863 928 optioner ger vid full teckning 37,9 Mkr brutto. Nyttjandeperiod 16–30 november.",
-          "source": "Dokumenterad milstolpe",
-          "url": "https://mfn.se/a/isofol-medical/teckningskursen-for-teckningsoptioner-av-serie-to2-i-isofol-har-faststallts-till-0-95-sek-och-nyttjandeperioden-inleds-den-16-november-2026",
-          "verified": true,
-          "origin": "milstolpe",
-          "source_note": "Manuellt källgranskad post",
-          "details": "Teckningskursen motsvarar 70 % av VWAP på cirka 1,35 kr under mätperioden 2–13 november. Varje TO2 ger rätt att köpa en ny aktie. Sista handelsdag för optionerna är 26 november och nyttjandeperioden avslutas 30 november. Full teckning skulle öka aktieantalet med 39 863 928, vilket motsvarar omkring 11,06 % utspädning. Utfallet väntas omkring 1 december. Bolagets pressmeddelande anger cirka 37,7 Mkr, medan multiplikationen 39 863 928 × 0,95 kr ger 37,87 Mkr; skillnaden är inte förklarad.",
-          "importance": "Det fastställda priset ändrar inte bolagets kassa innan optionerna har utnyttjats och betalats.",
-          "key_facts": [
-            "Lösenpris: 0,95 kr per aktie",
-            "Antal TO2: 39 863 928",
-            "Maximal aritmetisk bruttolikvid: 37,87 Mkr",
-            "Sista handel: 26 november 2026",
-            "Sista nyttjandedag: 30 november 2026"
-          ],
-          "editorial_verified": true
-        },
-        {
-          "date": "2026-11-13",
-          "title": "Isofol Q3: fas II planeras i 15–20 europeiska center",
+          "title": "ABG höjer sitt riskjusterade värde för Isofol till 2,10 kr",
           "category": "Studie och resultat",
-          "summary": "Högsta fas Ib-dosen 500 mg/m² håller på att avslutas. Isofol utökar fas II-planen till 15–20 kliniker, samtidigt som kassan uppgår till 98,1 Mkr.",
-          "source": "Biostock",
-          "url": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026",
+          "summary": "ABG höjer sitt riskjusterade värde från 1,80 till 2,10 kr efter Q3. Optimistiskt scenario höjs från 10,50 till 11,00 kr, medan negativt scenario ligger kvar på 0,10 kr.",
+          "source": "Börsvärlden",
+          "url": "https://cr.abgsc.com/foretag/isofol-medical/Equity-research/2026/11/isofol-medical---clinical-momentum-builds-ahead-of-phase-2/",
           "verified": false,
           "origin": "rubrik",
           "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "details": "Den utökade fas II-studien ska omfatta fler patienter och fler kliniker. De nya planerna följer de preliminära fas Ib-observationerna och ett behov av ökad rekryteringskapacitet. Tidsplan och kostnader beror på kvarvarande fas Ib-patienter och regulatoriska förberedelser.",
-          "importance": "Utökad rekryteringskapacitet kan vara positiv för tidsplanen men kan också ge högre kostnader.",
+          "details": "ABG lyfter tidiga kliniska signaler från fas Ib och lägre kostnader än väntat. Analytikern ser fas II-start tidigt i Q1 2027 och anser att de kvarvarande kliniska och finansiella riskerna fortfarande är betydande.",
+          "importance": "Detta är en extern modellvärdering, inte ett garanterat kursmål eller bevis på effekt i randomiserad fas II.",
           "key_facts": [
-            "15–20 planerade fas II-center",
-            "Högsta fas Ib-dos: 500 mg/m²",
-            "Q3-kassa: cirka 98,1 Mkr"
+            "Riskjusterat: 1,80 → 2,10 kr",
+            "Optimistiskt scenario: 10,50 → 11,00 kr",
+            "Negativt scenario: oförändrat 0,10 kr",
+            "Fas II-start i ABG:s modell: tidigt Q1 2027"
           ],
-          "additional_source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd05sRGc1dUxuOUM0eGpjdDJoMHBOdWhsQmI0ZGNlTzAzT0lRQXN6QzFqUjhBeG01MTR4N3ZGektlX2ZsRHcyekNSNDhXYW1oWU9FZnp3WWVNUjRSWlZWdm9QSmllT2ExN0l1WnlPdGY3bEwyRzdJang2bmxjeHliclBRMA?oc=5",
-          "editorial_verified": true
+          "editorial_verified": true,
+          "sources": [
+            {
+              "url": "https://cr.abgsc.com/foretag/isofol-medical/Equity-research/2026/11/isofol-medical---clinical-momentum-builds-ahead-of-phase-2/",
+              "title": "ABG: riskjusterat Isofol-värde höjs till 2,10 kr",
+              "source": "Börsvärlden",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYUR5TTIyaGpuMzFybzBYbWRpVkliN3Y0YkpwaFJrTFJLeEtuQVA3U0Jmc2M3RHhfX2cxcm5iMm1TblZNSTRuUnNmRGRVU05BUE95elBTTHRkX1Q3SWdqWFZFdTl6SExTTjZXU0lfVTQwOTUzbGxzZzFqX3puZ21yWFo2WHRGWUNSS18xTmFIa1JDcXZjRV95TXEyZnRkUQ?oc=5",
+              "language": ""
+            }
+          ],
+          "match_titles": [
+            "abg höjer sitt riskjusterade värde för isofol till 2 10 kr",
+            "abg riskjusterat isofol värde höjs till 2 10 kr",
+            "abg riskjusterat värde höjs 1 80 2 10 kr"
+          ]
         },
         {
           "date": "2026-11-13",
@@ -1539,11 +1507,61 @@
             "Q3 OPEX: cirka 15 % under Redeyes förväntningar",
             "Kassa 30 september: 98,1 Mkr"
           ],
-          "editorial_verified": true
+          "editorial_verified": true,
+          "sources": [
+            {
+              "url": "https://www.borsvarlden.com/finwire/CRF00FEECC",
+              "title": "Redeye: basvärde 1,70 kr – oförändrat",
+              "source": "Dokumenterad milstolpe",
+              "language": ""
+            }
+          ],
+          "match_titles": [
+            "redeye basvärde 1 70 kr oförändrat"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "title": "Isofol fastställer lösenpriset för TO2 till 0,95 kr",
+          "category": "Emission och finansiering",
+          "summary": "",
+          "source": "MFN · bolagets pressmeddelande",
+          "url": "https://mfn.se/a/isofol-medical/teckningskursen-for-teckningsoptioner-av-serie-to2-i-isofol-har-faststallts-till-0-95-sek-och-nyttjandeperioden-inleds-den-16-november-2026",
+          "verified": false,
+          "origin": "bolagsflöde",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "published_at": "2026-11-13 19:00:00",
+          "match_titles": [
+            "isofol fastställer lösenpriset för to2 till 0 95 kr",
+            "isofol medical har spikat lösenpris för teckningsoptioner till 0 95 kronor per aktie",
+            "teckningskursen för teckningsoptioner av serie to2 i isofol har fastställts till 0 95 sek och nyttjandeperioden inleds den 16 november 2026",
+            "the subscription price for warrants of series to2 in isofol has been set at sek 0 95 and the exercise period commences on 16 november 2026",
+            "to2 handel lösenpris 0 95 kr nyttjande 16 30 nov",
+            "to2 kursen fastställd till 0 95 kr teckning 16 30 november",
+            "to2 lösenpris 0 95 kr möjlig likvid 37 9 mkr"
+          ],
+          "sources": [
+            {
+              "url": "https://mfn.se/a/isofol-medical/teckningskursen-for-teckningsoptioner-av-serie-to2-i-isofol-har-faststallts-till-0-95-sek-och-nyttjandeperioden-inleds-den-16-november-2026",
+              "title": "Teckningskursen för teckningsoptioner av serie TO2 i Isofol har fastställts till 0,95 SEK och nyttjandeperioden inleds den 16 november 2026",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVlnNnlqeFM4U1FlUWJwVDdyRU4tb2J4NnkzMkh1RkRNQkNXa3U4ZW5Bc3hnVWVQdy1mbTdFODFOV1N4SXM1LWsxeFZwVENWM25zZHZRUlZvWjBIWFlVMXVnUHQ3WU14QzkzWlFOT3pmSXU1R2JvcHlsTzF3OEdiSHRnU3ZIRmM2Xy1xYjFtU2FjNXJneEUwTlgtNlBVYVdxS0Nla21vcC13S3kyNUFkWllvaDJVdFo2TlpuXw?oc=5",
+              "title": "Isofol Medical har spikat lösenpris för teckningsoptioner till 0,95 kronor per aktie",
+              "source": "Börsvärlden",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZMzVHVUZkWFA2UWlCUExBNWRBSUJadTdKRm1WLThpR1U2R3BoNjVQaktZZTZNOWFaUkZtQXpPSUVZYXF0Ukk0Tk5oWW53TVFaRlNSWFRqZGl1WWxlLXpB?oc=5",
+              "language": ""
+            }
+          ]
         },
         {
           "date": "2026-11-12",
-          "title": "Isofol Q3: 98,1 Mkr i kassan och fas Ib nära avslut",
+          "title": "Isofol publicerar delårsrapport för tredje kvartalet",
           "category": "Rapport och ekonomi",
           "summary": "Kassan var 98,1 Mkr per 30 september, jämfört med 138,8 Mkr året innan. Periodresultatet för Q3 var −12,0 Mkr. Fas Ib går mot sista dosbeslutet.",
           "source": "Dokumenterad milstolpe",
@@ -1560,29 +1578,55 @@
             "Maxdos i fas Ib: 500 mg/m²",
             "Bolagets kapitalbedömning: minst 12 månader från 30 sep"
           ],
-          "additional_source_url": "https://www.inderes.dk/en/releases/isofol-medical-ab-publ-publishes-interim-report-january-september-2026",
-          "editorial_verified": true
+          "editorial_verified": true,
+          "sources": [
+            {
+              "url": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026",
+              "title": "Isofol Q3: 98,1 Mkr i kassan och fas Ib nära avslut",
+              "source": "Dokumenterad milstolpe",
+              "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd05sRGc1dUxuOUM0eGpjdDJoMHBOdWhsQmI0ZGNlTzAzT0lRQXN6QzFqUjhBeG01MTR4N3ZGektlX2ZsRHcyekNSNDhXYW1oWU9FZnp3WWVNUjRSWlZWdm9QSmllT2ExN0l1WnlPdGY3bEwyRzdJang2bmxjeHliclBRMA?oc=5",
+              "language": ""
+            }
+          ],
+          "match_titles": [
+            "isofol medical ab publ publicerar delårsrapport för januari september 2026",
+            "isofol medical ab publ publishes interim report january september 2026",
+            "isofol publicerar delårsrapport för tredje kvartalet",
+            "isofol q3 98 1 mkr i kassan och fas ib nära avslut",
+            "isofol q3 fas ii planeras i 15 20 europeiska center"
+          ]
         },
         {
           "date": "2026-11-10",
-          "title": "Fas Ib: 10 behandlade, 5 bedöms kunna opereras",
-          "category": "Övrigt",
-          "summary": "Samtliga utvärderade patienter hade sjukdomskontroll; 5 av 10 behandlade bedömdes kunna bli aktuella för tumörkirurgi. Inga dosbegränsande biverkningar noterades.",
-          "source": "Dokumenterad milstolpe",
+          "title": "Isofol lämnar ny uppdatering från pågående fas Ib/II-studie av arfolitixorin",
+          "category": "Studie och resultat",
+          "summary": "",
+          "source": "MFN · bolagets pressmeddelande",
           "url": "https://mfn.se/a/isofol-medical/isofol-lamnar-ny-uppdatering-fran-pagaende-fas-ib-ii-studie-av-arfolitixorin",
-          "verified": true,
-          "origin": "milstolpe",
-          "source_note": "Manuellt källgranskad post",
-          "details": "Isofol rapporterade den 10 november preliminära data från fas Ib/II-studien i metastaserad kolorektalcancer. En tydlig majoritet av de utvärderade patienterna uppvisade tumörkrympning. Bolaget beslutade också att utöka fas II-delen till fler center och länder för en bredare randomiserad jämförelse.",
-          "importance": "Det är tidiga observationer utan avslutad randomiserad fas II-jämförelse, och de visar inte ännu säker klinisk överlägsenhet.",
-          "key_facts": [
-            "10 patienter behandlade",
-            "5 patienter möjliga kirurgikandidater",
-            "Sjukdomskontroll hos samtliga utvärderade",
-            "Inga dosbegränsande toxiciteter hittills"
+          "verified": false,
+          "origin": "bolagsflöde",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "published_at": "2026-11-10 15:30:00",
+          "match_titles": [
+            "fas ib 10 behandlade 5 bedöms kunna opereras",
+            "isofol lämnar ny uppdatering från pågående fas ib ii studie av arfolitixorin",
+            "isofol provides a new update on the ongoing phase ib ii clinical study of arfolitixorin"
           ],
-          "additional_source_url": "https://mfn.se/a/isofol-medical/isofol-provides-a-new-update-on-the-ongoing-phase-ib-ii-clinical-study-of-arfolitixorin.iframe",
-          "editorial_verified": true
+          "sources": [
+            {
+              "url": "https://mfn.se/a/isofol-medical/isofol-lamnar-ny-uppdatering-fran-pagaende-fas-ib-ii-studie-av-arfolitixorin",
+              "title": "Isofol lämnar ny uppdatering från pågående fas Ib/II-studie av arfolitixorin",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
+            },
+            {
+              "url": "https://mfn.se/a/isofol-medical/isofol-provides-a-new-update-on-the-ongoing-phase-ib-ii-clinical-study-of-arfolitixorin.iframe",
+              "language": ""
+            }
+          ]
         }
       ],
       "updates": [],
