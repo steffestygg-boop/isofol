@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-01T11:45:19+01:00",
+  "updated_at": "2026-12-01T16:59:13+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,9 +12,58 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-01",
-      "generated_at": "2026-12-01T11:45:19+01:00",
-      "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 3 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
-      "events": [],
+      "generated_at": "2026-12-01T16:59:13+01:00",
+      "intro": "En framträdande nyhetsrubrik: Isofol erhåller bruttolikvid om 37,9 MSEK i samband med optionsinlösen och garantiåtagande för teckningsoptioner av serie TO2 samt beslutar om riktad nyemission. Innehållet i artikeln behöver kontrolleras mot originalkällan. Dessutom finns 3 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "title": "Isofol erhåller bruttolikvid om 37,9 MSEK i samband med optionsinlösen och garantiåtagande för teckningsoptioner av serie TO2 samt beslutar om riktad nyemission",
+          "category": "Emission och finansiering",
+          "summary": "",
+          "source": "MFN · bolagets pressmeddelande",
+          "url": "https://mfn.se/a/isofol-medical/isofol-erhaller-bruttolikvid-om-37-9-msek-i-samband-med-optionsinlosen-och-garantiatagande-for-teckningsoptioner-av-serie-to2-samt-beslutar-om-riktad-nyemission",
+          "verified": false,
+          "origin": "bolagsflöde",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "published_at": "2026-12-01 16:45:00",
+          "match_titles": [
+            "isofol erhåller bruttolikvid om 37 9 msek i samband med optionsinlösen och garantiåtagande för teckningsoptioner av serie to2 samt beslutar om riktad nyemission",
+            "isofol receives gross proceeds of sek 37 9 million in connection with the exercise of warrants and the guarantee commitment for warrants of series to2 and resolves on a directed share issue"
+          ],
+          "sources": [
+            {
+              "url": "https://mfn.se/a/isofol-medical/isofol-erhaller-bruttolikvid-om-37-9-msek-i-samband-med-optionsinlosen-och-garantiatagande-for-teckningsoptioner-av-serie-to2-samt-beslutar-om-riktad-nyemission",
+              "title": "Isofol erhåller bruttolikvid om 37,9 MSEK i samband med optionsinlösen och garantiåtagande för teckningsoptioner av serie TO2 samt beslutar om riktad nyemission",
+              "source": "MFN · bolagets pressmeddelande",
+              "language": "sv"
+            }
+          ],
+          "editorial_verified": false
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Isofol Medical erhåller 38 miljoner kronor från optionslösen",
+          "category": "Övrigt",
+          "summary": "",
+          "source": "Börsvärlden",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTENYeXM1bGQxRHdCZzZIOWp0QXdWRjJjSThSdGVndVExcEc3RGx3Z3dBT1c4Qld4UjJ2bzFIcElxUk1UMmxYYk1zQ2YxNnZfcHFvQ0YyVXhrR3dTVWlNQkZTd3NVSml5WWRzMkVrMHczUklfU1RBX3J1a3VXRDA1YlBPTHVPVEZyNURIeTlENm95cTNmYzhJNw?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTENYeXM1bGQxRHdCZzZIOWp0QXdWRjJjSThSdGVndVExcEc3RGx3Z3dBT1c4Qld4UjJ2bzFIcElxUk1UMmxYYk1zQ2YxNnZfcHFvQ0YyVXhrR3dTVWlNQkZTd3NVSml5WWRzMkVrMHczUklfU1RBX3J1a3VXRDA1YlBPTHVPVEZyNURIeTlENm95cTNmYzhJNw?oc=5",
+              "title": "Isofol Medical erhåller 38 miljoner kronor från optionslösen",
+              "source": "Börsvärlden",
+              "language": "sv"
+            }
+          ],
+          "editorial_verified": false,
+          "match_titles": [
+            "isofol medical erhåller 38 miljoner kronor från optionslösen"
+          ]
+        }
+      ],
       "updates": [
         {
           "title": "Emissionsbarometern uppdaterad",
@@ -421,9 +470,9 @@
         "baseline_date": "2026-11-27",
         "baseline": 0.958,
         "latest_date": "2026-12-01",
-        "latest": 0.926,
-        "change_sek": -0.032,
-        "change_percent": -3.34,
+        "latest": 0.91,
+        "change_sek": -0.048,
+        "change_percent": -5.01,
         "source_url": "https://finance.yahoo.com/quote/ISOFOL.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
