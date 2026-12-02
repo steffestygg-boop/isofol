@@ -5,6 +5,7 @@ from urllib.parse import urlsplit
 
 # Curated matches for headlines that describe the same event in different words.
 STORIES = (
+    (r'2026-12-01', r'isofol.*(?:options(?:in)?lösen|to2.*utfall|exercise of warrants|utfall.*to2)', 'Isofol får 37,9 Mkr brutto från TO2 och garantiemissionen'),
     (r'2026-11-(30)|2026-12-01', r'söderström|kliver av styrelsen|valberedning presenterar.*styrelse|nomination committee presents proposal', 'Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande'),
     (r'2026-11-27', r'anders svensson.*(?:ordförande|chairman)|tillförordnad styrelseordförande', 'Anders Svensson blir tillförordnad ordförande i Cereno'),
     (r'2026-11-1[67]', r'johan eriksson|styrelseledamot avgår på egen begäran', 'Johan Eriksson lämnar Cerenos styrelse'),

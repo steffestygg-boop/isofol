@@ -127,7 +127,7 @@ def load_official_press_links() -> list[dict]:
     return parser.results[:35]
 
 def classification(title: str) -> str:
-    if re.search(r"\\bTO2\\b|teckningsoption|optionsinl[oö]sen|warrants? of series TO2", title, re.I):
+    if re.search(r"\bTO2\b|teckningsoption|optionsinl[oö]sen|warrants? of series TO2", title, re.I):
         return "TO2 / befintliga optioner"
     if _ISSUE_RX.search(title) and not _ISSUE_NEGATION.search(title):
         return "emission"
@@ -208,7 +208,7 @@ def main() -> None:
                  i.get("date", "") > cutoff.isoformat() and i["signal"] == "emission"]
     latest_info = [
       "Senast verifierad Q3 2026: 98,1 miljoner kr i likvida medel den 30 september, kvartalets operativa kassaflöde −16,9 miljoner kr.",
-      "TO2: officiell kurs 0,95 kr fastställd 13 november. Teckningsperiod 16–30 november, sista handel 26 november. Faktiskt utfall meddelas omkring 1 december. Ingen framtida likvid antas förrän faktisk teckning och betalning verifierats.",
+      company["warrants"]["potential_cash_comment"],
       "Bolaget bedömer befintlig finansiering tillräcklig för planerad drift 12 månader efter 30 september 2026. Tidens gång mot riktmärket räknas om varje vecka.",
     ]
     if issues:
@@ -256,7 +256,7 @@ def main() -> None:
                           "mot fullständiga originalbesked innan prognosen omkalibreras."),
        "sources": {
           "company_report": company["q3_url"],
-          "warrants": company["warrants"]["url"],
+          "warrants": company["warrants"].get("outcome_url", company["warrants"]["url"]),
           "official_feed": model["monitoring"]["official_press"],
        },
     }
