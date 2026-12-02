@@ -13,13 +13,13 @@
       "start": "2026-11-30",
       "end": "2026-12-02",
       "generated_at": "2026-12-02T09:43:24+01:00",
-      "intro": "Veckans tydligaste källanknutna besked: Isofol får 37,9 Mkr brutto från TO2 och garantiemissionen. Dessutom finns 4 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
+      "intro": "Veckans tydligaste källanknutna besked: Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission. Dessutom finns 4 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
           "date": "2026-12-01",
-          "title": "Isofol får 37,9 Mkr brutto från TO2 och garantiemissionen",
+          "title": "Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission",
           "category": "Emission och finansiering",
-          "summary": "59,2 % av TO2 nyttjades och gav 22,4 Mkr i betald bruttolikvid. En beslutad riktad emission till ABG för resterande 40,8 % motsvarar ytterligare 15,5 Mkr. Totalt 37,9 Mkr brutto och uppskattningsvis 34,0 Mkr netto enligt bolaget.",
+          "summary": "59,2 % av TO2 nyttjades och gav 22,4 Mkr i betald bruttolikvid. Den beslutade ABG-emissionen för resterande 40,8 % motsvarar 15,5 Mkr. Betalning för ABG-emissionen är obekräftad i beskedet. För båda delarna tillsammans anger Isofol 37,9 Mkr brutto och uppskattar 34,0 Mkr netto efter cirka 3,9 Mkr i kostnader.",
           "source": "Isofol Medical",
           "url": "https://mfn.se/a/isofol-medical/isofol-erhaller-bruttolikvid-om-37-9-msek-i-samband-med-optionsinlosen-och-garantiatagande-for-teckningsoptioner-av-serie-to2-samt-beslutar-om-riktad-nyemission",
           "verified": true,
@@ -28,7 +28,7 @@
           "sources": [
             {
               "url": "https://mfn.se/a/isofol-medical/isofol-erhaller-bruttolikvid-om-37-9-msek-i-samband-med-optionsinlosen-och-garantiatagande-for-teckningsoptioner-av-serie-to2-samt-beslutar-om-riktad-nyemission",
-              "title": "Isofol får 37,9 Mkr brutto från TO2 och garantiemissionen",
+              "title": "Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission",
               "source": "Isofol Medical",
               "language": "sv"
             },
@@ -42,12 +42,13 @@
           "match_titles": [
             "isofol erhåller bruttolikvid om 37 9 msek i samband med optionsinlösen och garantiåtagande för teckningsoptioner av serie to2 samt beslutar om riktad nyemission",
             "isofol får 37 9 mkr brutto från to2 och garantiemissionen",
+            "isofols to2 utfall 22 4 mkr betalt och 15 5 mkr i beslutad abg emission",
             "isofol medical erhåller 38 miljoner kronor från optionslösen",
             "isofol receives gross proceeds of sek 37 9 million in connection with the exercise of warrants and the guarantee commitment for warrants of series to2 and resolves on a directed share issue",
             "isofols to2 utfall 59 2 nyttjade och 37 9 mkr brutto inklusive garantiemission",
             "to2 teckningsutfall"
           ],
-          "details": "23 596 676 aktier från optionslösen och 16 267 252 aktier i den riktade emissionen, båda till 0,95 kr per aktie. Efter registrering blir det totalt 360 355 551 aktier, motsvarande 11,06 % total utspädning för en ägare som inte deltog.",
+          "details": "23 596 676 aktier från optionslösen ger vid registrering 344 088 299 aktier och 6,86 % utspädning för den som inte deltog. Efter registrering även av ABG-emissionens 16 267 252 aktier blir det 360 355 551 aktier och 11,06 % total utspädning. Båda delarna har teckningskurs 0,95 kr. Interimsaktierna från optionslösen väntas bli stamaktier cirka sju bankdagar efter registrering.",
           "importance": "",
           "key_facts": [
             "59,2 % nyttjade",

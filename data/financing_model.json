@@ -1,7 +1,7 @@
 {
   "version": "1.3.0-to2-outcome",
   "curated_at": "2026-12-01",
-  "scope": "Bedömning av risken att Isofol annonserar en NY kontant kapitalanskaffning via aktie- eller unitemission inom rullande 3/6/12 månader. TO2-utfallet och den riktade emissionen inom garantin hör till den redan genomförda finansieringsrundan.",
+  "scope": "Bedömning av risken att Isofol annonserar en NY kontant kapitalanskaffning via aktie- eller unitemission inom rullande 3/6/12 månader. TO2-utfallet och den riktade emissionen inom garantin hör till samma finansieringsrunda.",
   "company": {
     "report_date": "2026-09-30",
     "reported_at": "2026-11-12",
@@ -22,7 +22,7 @@
       "vwap_period": "2026-11-02–2026-11-13",
       "price_floor_sek": 0.48,
       "price_ceiling_sek": 1.6,
-      "potential_cash_comment": "59,2 % av TO2 nyttjades och gav 22,4 Mkr i betald bruttolikvid. En beslutad riktad emission till ABG för resterande 40,8 % motsvarar ytterligare 15,5 Mkr. Totalt 37,9 Mkr före kostnader. Isofol uppskattar nettolikviden till cirka 34,0 Mkr efter kostnader på cirka 3,9 Mkr.",
+      "potential_cash_comment": "59,2 % av TO2 nyttjades och gav 22,4 Mkr i betald bruttolikvid. Den beslutade ABG-emissionen för resterande 40,8 % motsvarar 15,5 Mkr. Betalning för ABG-emissionen är obekräftad i beskedet. För båda delarna tillsammans anger Isofol 37,9 Mkr brutto och uppskattar 34,0 Mkr netto efter cirka 3,9 Mkr i kostnader.",
       "url": "https://mfn.se/a/isofol-medical/teckningskursen-for-teckningsoptioner-av-serie-to2-i-isofol-har-faststallts-till-0-95-sek-och-nyttjandeperioden-inleds-den-16-november-2026",
       "price_status": "fastställt",
       "price_decision_date": "2026-11-13",
@@ -135,7 +135,7 @@
     "run_frequency": "Varje måndag 07:25 UTC via GitHub Actions. Körningstid kan fördröjas.",
     "official_press": "https://isofolmedical.com/sv/nyheter-press/",
     "financial_reports": "https://isofolmedical.com/sv/investerare/finansiella-rapporter/",
-    "warrant_outcome_note": "59,2 % av TO2 nyttjades och gav 22,4 Mkr i betald bruttolikvid. En beslutad riktad emission till ABG för resterande 40,8 % motsvarar ytterligare 15,5 Mkr. Totalt 37,9 Mkr före kostnader. Isofol uppskattar nettolikviden till cirka 34,0 Mkr efter kostnader på cirka 3,9 Mkr.",
+    "warrant_outcome_note": "59,2 % av TO2 nyttjades och gav 22,4 Mkr i betald bruttolikvid. Den beslutade ABG-emissionen för resterande 40,8 % motsvarar 15,5 Mkr. Betalning för ABG-emissionen är obekräftad i beskedet. För båda delarna tillsammans anger Isofol 37,9 Mkr brutto och uppskattar 34,0 Mkr netto efter cirka 3,9 Mkr i kostnader.",
     "note": "Bevakar officiella bolagsmeddelanden och omvärldsflöden. Veckoberäkningen tar hänsyn till förfluten tid; finansiella uppdateringar baserade på nya rapporter kräver källgranskning. Bevakningen är inte fullständig."
   },
   "warning_signals": {
