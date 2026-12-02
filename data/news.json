@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:41:26+01:00",
+  "updated_at": "2026-12-02T11:29:43+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -28,13 +28,20 @@
           "title": "Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission",
           "source": "Isofol Medical",
           "language": "sv"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTENYeXM1bGQxRHdCZzZIOWp0QXdWRjJjSThSdGVndVExcEc3RGx3Z3dBT1c4Qld4UjJ2bzFIcElxUk1UMmxYYk1zQ2YxNnZfcHFvQ0YyVXhrR3dTVWlNQkZTd3NVSml5WWRzMkVrMHczUklfU1RBX3J1a3VXRDA1YlBPTHVPVEZyNURIeTlENm95cTNmYzhJNw?oc=5",
+          "title": "Isofol Medical erhåller 38 miljoner kronor från optionslösen",
+          "source": "Börsvärlden",
+          "language": "sv"
         }
       ],
       "match_titles": [
         "isofol erhåller bruttolikvid om 37 9 msek i samband med optionsinlösen och garantiåtagande för teckningsoptioner av serie to2 samt beslutar om riktad nyemission",
         "isofol får 37 9 mkr brutto från to2 och garantiemissionen",
-        "isofols to2 utfall 22 4 mkr betalt och 15 5 mkr i beslutad abg emission",
+        "isofol medical erhåller 38 miljoner kronor från optionslösen",
         "isofol receives gross proceeds of sek 37 9 million in connection with the exercise of warrants and the guarantee commitment for warrants of series to2 and resolves on a directed share issue",
+        "isofols to2 utfall 22 4 mkr betalt och 15 5 mkr i beslutad abg emission",
         "isofols to2 utfall 59 2 nyttjade och 37 9 mkr brutto inklusive garantiemission",
         "to2 teckningsutfall"
       ]
@@ -223,7 +230,7 @@
       ],
       "sources": [
         {
-          "url": "https://mfn.se/a/isofol-medical/isofol-presenterar-pa-kommande-investerarmoten-i-december",
+          "url": "https://mfn.se/a/isofol-medical/isofol-presenterar-pa-kommande-investerarmoten-i-december.iframe",
           "title": "Isofol presenterar på kommande investerarmöten i december",
           "source": "MFN · bolagets pressmeddelande",
           "language": "sv"
@@ -433,8 +440,6 @@
       ]
     }
   ],
-  "source_errors": [
-    "RSS-sökning kunde inte läsas: HTTP Error 503: Service Unavailable"
-  ],
+  "source_errors": [],
   "pending_reviews": []
 }
