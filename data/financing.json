@@ -46,6 +46,15 @@
   ],
   "latest_items": [
     {
+      "title": "Isofol Medical erhåller 38 miljoner kronor från optionslösen - Börsvärlden",
+      "date": "2026-12-01",
+      "source": "Börsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTENYeXM1bGQxRHdCZzZIOWp0QXdWRjJjSThSdGVndVExcEc3RGx3Z3dBT1c4Qld4UjJ2bzFIcElxUk1UMmxYYk1zQ2YxNnZfcHFvQ0YyVXhrR3dTVWlNQkZTd3NVSml5WWRzMkVrMHczUklfU1RBX3J1a3VXRDA1YlBPTHVPVEZyNURIeTlENm95cTNmYzhJNw?oc=5",
+      "category": "varningssignaler",
+      "official": false,
+      "signal": "övrigt"
+    },
+    {
       "title": "Isofol Medical erhåller toppgaranti på 16,5 miljoner från ABG Sundal Collier för TO2 - Börsvärlden",
       "date": "2026-11-27",
       "source": "Börsvärlden",
@@ -161,15 +170,6 @@
       "category": "jämförelsebolag",
       "official": false,
       "signal": "emission"
-    },
-    {
-      "title": "Cereno Scientific planerar företrädesemission på 400 miljoner kronor – förlänger lån - Börsvärlden",
-      "date": "2026-11-12",
-      "source": "Börsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGZjdVdjVWNHSURna1VrRWtLQ0xPNHRkV2NRamo4QnlhTEJsbUtpVW9meThLOUpna3dTWVUxMXlWYjZHRjNoaXJuc0JCWUUteERRRWlfd1EwSFBsdFFQT1NKVGpaRHdmSWJSeWJGQVRIVkZxXzFrc19xTFFYRUdSN1ctYWNPRkF1Q05YT0VkN1V3YU9aM1RqcXBLMkM1cS04bzU5Y0tUOG1nSHNranFRcFhPVkpuUQ?oc=5",
-      "category": "jämförelsebolag",
-      "official": false,
-      "signal": "emission"
     }
   ],
   "review_needed": [],
@@ -193,7 +193,7 @@
       "category": "runway"
     }
   ],
-  "alerts_checked_at": "2026-12-02T10:48:07+01:00",
+  "alerts_checked_at": "2026-12-02T13:49:15+01:00",
   "alerts_source_status": "flöden kontrollerade, inte heltäckande",
   "price_confirmation": {
     "date": "2026-11-13",
