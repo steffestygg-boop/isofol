@@ -1,18 +1,17 @@
 {
-  "updated_at": "2026-12-02T09:40:02+01:00",
+  "updated_at": "2026-12-02T09:44:06+01:00",
   "based_on_report": "2026-09-30",
   "automated_checked": true,
-  "coverage_status": "delvis_kontrollerad",
+  "coverage_status": "källor_kontrollerade_inga_nya_finansfakta",
   "checked_sources": [
+    "bolaget: Google News RSS",
+    "omvärld: Google News RSS",
+    "jämförelsebolag: Google News RSS",
+    "varningssignaler: Google News RSS",
+    "börsmeddelanden: Google News RSS",
     "officiell presslista"
   ],
-  "failed_sources": [
-    "bolaget: HTTP Error 503: Service Unavailable",
-    "omvärld: HTTP Error 429: Too Many Requests",
-    "jämförelsebolag: HTTP Error 503: Service Unavailable",
-    "varningssignaler: HTTP Error 503: Service Unavailable",
-    "börsmeddelanden: HTTP Error 503: Service Unavailable"
-  ],
+  "failed_sources": [],
   "days_since_report": 63,
   "months_to_company_runway_proxy": 9.9,
   "methodology_version": "1.3.0-to2-outcome",
@@ -43,44 +42,16 @@
   "latest_information": [
     "Senast verifierad Q3 2026: 98,1 miljoner kr i likvida medel den 30 september, kvartalets operativa kassaflöde −16,9 miljoner kr.",
     "59,2 % av TO2 nyttjades och gav 22,4 Mkr i betald bruttolikvid. En beslutad riktad emission till ABG för resterande 40,8 % motsvarar ytterligare 15,5 Mkr. Totalt 37,9 Mkr före kostnader. Isofol uppskattar nettolikviden till cirka 34,0 Mkr efter kostnader på cirka 3,9 Mkr.",
-    "Bolaget bedömer befintlig finansiering tillräcklig för planerad drift 12 månader efter 30 september 2026. Tidens gång mot riktmärket räknas om varje vecka.",
-    "En eller flera källor kunde inte kontrolleras. Riskprocenten bygger då på föregående verifierade bolagsuppgifter plus tidens gång."
+    "Bolaget bedömer befintlig finansiering tillräcklig för planerad drift 12 månader efter 30 september 2026. Tidens gång mot riktmärket räknas om varje vecka."
   ],
   "latest_items": [
     {
-      "title": "Warrants of 2026, series TO2",
-      "date": "",
-      "source": "Isofol Medical",
-      "url": "https://isofolmedical.com/investors/warrants-of-2026-series-to2/",
-      "category": "officiell lista",
-      "official": true,
-      "signal": "övrigt"
-    },
-    {
-      "title": "Isofols integritetspolicy (allmän)",
-      "date": "",
-      "source": "Isofol Medical",
-      "url": "https://isofolmedical.com/wp-content/uploads/2026/03/POL-103-G_Integrity-Policy-General_Ver-5.0_01Nov2025_website.pdf",
-      "category": "officiell lista",
-      "official": true,
-      "signal": "övrigt"
-    },
-    {
-      "title": "Isofols Expanded Access Policy",
-      "date": "",
-      "source": "Isofol Medical",
-      "url": "https://isofolmedical.com/wp-content/uploads/2025/09/POL-201-CD_Expanded-Access-policy-for-arfolitixorin_V2.0_01MAR2025-web.pdf",
-      "category": "officiell lista",
-      "official": true,
-      "signal": "övrigt"
-    },
-    {
-      "title": "Isofols Cookie Policy",
-      "date": "",
-      "source": "Isofol Medical",
-      "url": "https://isofolmedical.com/cookie-policy/",
-      "category": "officiell lista",
-      "official": true,
+      "title": "Isofol Medical erhåller 38 miljoner kronor från optionslösen - Börsvärlden",
+      "date": "2026-12-01",
+      "source": "Börsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTENYeXM1bGQxRHdCZzZIOWp0QXdWRjJjSThSdGVndVExcEc3RGx3Z3dBT1c4Qld4UjJ2bzFIcElxUk1UMmxYYk1zQ2YxNnZfcHFvQ0YyVXhrR3dTVWlNQkZTd3NVSml5WWRzMkVrMHczUklfU1RBX3J1a3VXRDA1YlBPTHVPVEZyNURIeTlENm95cTNmYzhJNw?oc=5",
+      "category": "varningssignaler",
+      "official": false,
       "signal": "övrigt"
     },
     {
@@ -90,7 +61,7 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVV3OGQ0Tk53X24tZ01aSkh4bHAwbklmTTMydmh0S05femtBeDFSTFNWZDg3VEZUaVZWQUFxODQ3YWhpQmNMeFh1OEptLWtsbktiVmpxcERPOVowd193QzFLRF9rUEtmS1FDU0dCZm1FYVNEVTVfeVJmSDhZU2Q3SnA4Y210TE5Ib2ZkS1FYLThqMFp0bEtyNUpEampMeHoxb3B6eGpOMnJoNGFNbDh2OHEyNnFUV2lZRTB2bw?oc=5",
       "category": "varningssignaler",
       "official": false,
-      "signal": "övrigt"
+      "signal": "TO2 / befintliga optioner"
     },
     {
       "title": "hem - Isofol Medical",
@@ -109,15 +80,6 @@
       "category": "jämförelsebolag",
       "official": false,
       "signal": "emission"
-    },
-    {
-      "title": "Isofol Medical har säkrat 7,8 miljoner kronor i teckningsåtaganden - Börsvärlden",
-      "date": "2026-11-24",
-      "source": "Börsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZklNdkhmR3JzS3ZPbmNQM2JxaWhDMmJDOENxTUhLaFc3ZzRQZTRjdEdSTFlMbnFNR2xlRlRMaDFQVVc2NzVHNTZpQ1RPc3NQMTlyRFdtT18wb0F0aC05dUpKeVVTWG5GUmJ0M2RkTnZQTy1kQzNIejZEQjhSNF83eEhVdUp6N2x4LU1VMWtlTFphVzBXTGttMlpiRjdCRmxvdGZaQg?oc=5",
-      "category": "varningssignaler",
-      "official": false,
-      "signal": "övrigt"
     },
     {
       "title": "Alla kliniska studier - Isofol Medical",
@@ -172,6 +134,42 @@
       "category": "jämförelsebolag",
       "official": false,
       "signal": "emission"
+    },
+    {
+      "title": "Teckningskursen för teckningsoptioner av serie TO2 i Isofol har fastställts till 0,95 SEK och nyttjandeperioden inleds den 16 november 2026 - Isofol Medical",
+      "date": "2026-11-14",
+      "source": "Isofol Medical",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTUE2QzY0M04xYjFSa2QzUW9pM3VWYW5teVFnM1FZVGdKeFRuUGl3SFBsSEdQbUVmQUNaLTVkUkhONDZNTk1kUXFqSUVTZm9BbjQtSFp6YXhiRnRCc0R1clhseENjMnhCSzVwcENzazZ1ZGpHNHY3WDJrbnJSN2lSSXFiazlKOWdWY0ZMTnduNnh0RzRfUFFmR0lJSlQ2TlBuUGhVdVZUZVdyV011VXFPMjROcHlHemxLY0NWM0szTXVMam1tbjlZRERhTFU2TjhBc1ZaZGs2LWVMc21hS0czTEhkdUtLdkR5TE5OaWIzUUtZR2taSF9ZMmhabzhXeVRHM1FoVkxJdWo?oc=5",
+      "category": "bolaget",
+      "official": true,
+      "signal": "TO2 / befintliga optioner"
+    },
+    {
+      "title": "Isofols Q3: fas Ib på upploppet och utökad fas II - Biostock",
+      "date": "2026-11-13",
+      "source": "Biostock",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd05sRGc1dUxuOUM0eGpjdDJoMHBOdWhsQmI0ZGNlTzAzT0lRQXN6QzFqUjhBeG01MTR4N3ZGektlX2ZsRHcyekNSNDhXYW1oWU9FZnp3WWVNUjRSWlZWdm9QSmllT2ExN0l1WnlPdGY3bEwyRzdJang2bmxjeHliclBRMA?oc=5",
+      "category": "omvärld",
+      "official": false,
+      "signal": "övrigt"
+    },
+    {
+      "title": "Cereno Scientific rasar efter handelsstopp 13 november 2026 - HurBra.se",
+      "date": "2026-11-13",
+      "source": "HurBra.se",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CcFdTR3pIa0NUMnNMUklqX0NpWUNDV3F3RWloSEFZUWNzYWVwMVVFbFllaDRjaXVSNXZqdWFKczhrVktVeHk5R0dxTGVZZEJhaGxkTndOX0NmVUtSSmF0a3ladU42em5vakl1VWtwc3NjUkVz?oc=5",
+      "category": "jämförelsebolag",
+      "official": false,
+      "signal": "övrigt"
+    },
+    {
+      "title": "Cereno Scientific planerar företrädesemission om 400 miljoner kronor för fortsatt klinisk utveckling - Biostock",
+      "date": "2026-11-12",
+      "source": "Biostock",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVmRaek9sMVZyc0Y4MC1EakZQWmRvOHQ5MHE1VlZocGpWN1R1MTRkVzRLUEFRaGFHTHdOMEw2UE9BcjBGbkVXWDhnb2h5c3ZCZ09yNWh4d1BpaU9OdG9GbUJQanpVa25zZUI4azEyWTlyUk9TNlNGeURJWDhHa3lpaldtdlZzMEJZVTFqbjV1ek1RZTJVZUV6M2ZyM0xPcThhUThrRDhHTVVXOW1mRDFlc1NVbHRHWWtFeG5Kb0RMUDczRDN1a0tZVQ?oc=5",
+      "category": "jämförelsebolag",
+      "official": false,
+      "signal": "emission"
     }
   ],
   "review_needed": [],
@@ -195,8 +193,8 @@
       "category": "runway"
     }
   ],
-  "alerts_checked_at": "2026-12-02T09:40:02+01:00",
-  "alerts_source_status": "ofullständig nätkontroll",
+  "alerts_checked_at": "2026-12-02T09:44:06+01:00",
+  "alerts_source_status": "flöden kontrollerade, inte heltäckande",
   "price_confirmation": {
     "date": "2026-11-13",
     "exercise_price_sek": 0.95,
