@@ -60,6 +60,30 @@ class NewsGroupingTests(unittest.TestCase):
         self.assertCountEqual([ref["url"] for ref in articles[0]["sources"]], [release, commentary])
         self.assertEqual(group_news(rss + articles), articles)
 
+    def test_later_isofol_to2_coverage_joins_reviewed_outcome(self):
+        outcome = {
+            "date": "2026-12-01",
+            "title": "Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission",
+            "url": "https://mfn.se/a/isofol-medical/to2-utfall",
+            "summary": "22,4 Mkr är betalt. Beskedet bekräftar beslutet om ABG-emissionen.",
+            "editorial_verified": True,
+        }
+        later = {
+            "date": "2026-12-03",
+            "title": "Isofol tillförs 37,9 miljoner kronor genom TO2 och garanti",
+            "url": "https://biostock.se/isofol-to2-och-garanti/",
+            "source": "BioStock",
+        }
+
+        events = group_news([later, outcome])
+
+        self.assertEqual(len(events), 1)
+        self.assertEqual(events[0]["date"], outcome["date"])
+        self.assertEqual(events[0]["summary"], outcome["summary"])
+        self.assertCountEqual([source["url"] for source in events[0]["sources"]],
+                              [outcome["url"], later["url"]])
+        self.assertEqual(group_news([later, *events]), events)
+
     def test_ambiguous_clipped_headline_keeps_distinct_events(self):
         prefix = "Bolaget meddelar att den internationella studien"
         items = [

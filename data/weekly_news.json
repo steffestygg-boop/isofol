@@ -16,29 +16,6 @@
       "intro": "Veckans tydligaste källanknutna besked: Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission. Dessutom finns 4 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
-          "date": "2026-12-03",
-          "title": "Isofol tillförs 37,9 miljoner kronor genom TO2 och garanti",
-          "category": "Emission och finansiering",
-          "summary": "",
-          "source": "Biostock",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFRlNHgxZGRoMkZwNGV5VkViUzFoaWVxZ3hrTGFGeDgtSmxPUVBlNjVJUnZtSHllMGJLdFR4b3V6OTlEbDU0TFFmUlA0TUY0Ti1KY1pzVHk5TnBOQ2pNMGliNGNjbzIteE5zMzE1XzRxTEtCbXJ1blM5TFVaSUFRdTU3cnBXVWpPWDFON2pRWQ?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "sources": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFRlNHgxZGRoMkZwNGV5VkViUzFoaWVxZ3hrTGFGeDgtSmxPUVBlNjVJUnZtSHllMGJLdFR4b3V6OTlEbDU0TFFmUlA0TUY0Ti1KY1pzVHk5TnBOQ2pNMGliNGNjbzIteE5zMzE1XzRxTEtCbXJ1blM5TFVaSUFRdTU3cnBXVWpPWDFON2pRWQ?oc=5",
-              "title": "Isofol tillförs 37,9 miljoner kronor genom TO2 och garanti",
-              "source": "Biostock",
-              "language": "sv"
-            }
-          ],
-          "editorial_verified": false,
-          "match_titles": [
-            "isofol tillförs 37 9 miljoner kronor genom to2 och garanti"
-          ]
-        },
-        {
           "date": "2026-12-01",
           "title": "Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission",
           "category": "Emission och finansiering",
@@ -60,6 +37,12 @@
               "title": "Isofol Medical erhåller 38 miljoner kronor från optionslösen",
               "source": "Börsvärlden",
               "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFRlNHgxZGRoMkZwNGV5VkViUzFoaWVxZ3hrTGFGeDgtSmxPUVBlNjVJUnZtSHllMGJLdFR4b3V6OTlEbDU0TFFmUlA0TUY0Ti1KY1pzVHk5TnBOQ2pNMGliNGNjbzIteE5zMzE1XzRxTEtCbXJ1blM5TFVaSUFRdTU3cnBXVWpPWDFON2pRWQ?oc=5",
+              "title": "Isofol tillförs 37,9 miljoner kronor genom TO2 och garanti",
+              "source": "Biostock",
+              "language": "sv"
             }
           ],
           "match_titles": [
@@ -67,6 +50,7 @@
             "isofol får 37 9 mkr brutto från to2 och garantiemissionen",
             "isofol medical erhåller 38 miljoner kronor från optionslösen",
             "isofol receives gross proceeds of sek 37 9 million in connection with the exercise of warrants and the guarantee commitment for warrants of series to2 and resolves on a directed share issue",
+            "isofol tillförs 37 9 miljoner kronor genom to2 och garanti",
             "isofols to2 utfall 22 4 mkr betalt och 15 5 mkr i beslutad abg emission",
             "isofols to2 utfall 59 2 nyttjade och 37 9 mkr brutto inklusive garantiemission",
             "to2 teckningsutfall"
