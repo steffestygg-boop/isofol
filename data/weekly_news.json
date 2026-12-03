@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-02T17:03:59+01:00",
+  "updated_at": "2026-12-03T11:42:10+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -11,10 +11,33 @@
       "week": 49,
       "year": 2026,
       "start": "2026-11-30",
-      "end": "2026-12-02",
-      "generated_at": "2026-12-02T17:03:59+01:00",
+      "end": "2026-12-03",
+      "generated_at": "2026-12-03T11:42:09+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission. Dessutom finns 4 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
+        {
+          "date": "2026-12-03",
+          "title": "Isofol tillförs 37,9 miljoner kronor genom TO2 och garanti",
+          "category": "Emission och finansiering",
+          "summary": "",
+          "source": "Biostock",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFRlNHgxZGRoMkZwNGV5VkViUzFoaWVxZ3hrTGFGeDgtSmxPUVBlNjVJUnZtSHllMGJLdFR4b3V6OTlEbDU0TFFmUlA0TUY0Ti1KY1pzVHk5TnBOQ2pNMGliNGNjbzIteE5zMzE1XzRxTEtCbXJ1blM5TFVaSUFRdTU3cnBXVWpPWDFON2pRWQ?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFRlNHgxZGRoMkZwNGV5VkViUzFoaWVxZ3hrTGFGeDgtSmxPUVBlNjVJUnZtSHllMGJLdFR4b3V6OTlEbDU0TFFmUlA0TUY0Ti1KY1pzVHk5TnBOQ2pNMGliNGNjbzIteE5zMzE1XzRxTEtCbXJ1blM5TFVaSUFRdTU3cnBXVWpPWDFON2pRWQ?oc=5",
+              "title": "Isofol tillförs 37,9 miljoner kronor genom TO2 och garanti",
+              "source": "Biostock",
+              "language": "sv"
+            }
+          ],
+          "editorial_verified": false,
+          "match_titles": [
+            "isofol tillförs 37 9 miljoner kronor genom to2 och garanti"
+          ]
+        },
         {
           "date": "2026-12-01",
           "title": "Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission",
@@ -466,10 +489,10 @@
         "symbol": "ISOFOL.ST",
         "baseline_date": "2026-11-27",
         "baseline": 0.958,
-        "latest_date": "2026-12-02",
-        "latest": 0.94,
-        "change_sek": -0.018,
-        "change_percent": -1.88,
+        "latest_date": "2026-12-03",
+        "latest": 0.997,
+        "change_sek": 0.039,
+        "change_percent": 4.07,
         "source_url": "https://finance.yahoo.com/quote/ISOFOL.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
