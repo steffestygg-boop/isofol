@@ -171,7 +171,7 @@
 <p class="milestone-timing-info">Läs av tidpunkten på tidsaxeln. Tecknet ≈ markerar ett uppskattat kvartal. Öppna en milstolpe för detaljer och källor. En ändrad prognos visar hur tidsplanen har flyttats.</p>
 <div class="milestone-key" role="group" aria-label="Milstolparnas status"><span><i aria-hidden="true"></i>Levererad · grön, heldragen</span><span><i class="upcoming" aria-hidden="true"></i>Kommande · blå, streckad</span></div><div class="toolbar"><div class="group"><span class="hint">VISA</span><button class="period active" data-period="relevant">Aktuellt</button><button class="period" data-period="all">Allt</button><button class="period" data-period="done">Historik</button><button class="period" data-period="future">Framåt</button><button id="toggle-delays" class="delay-toggle active" type="button" aria-pressed="true" aria-label="Visa eller dölj förseningar" title="Visa eller dölj tidsplansförskjutningar">Förseningar</button></div><div class="group"><span class="hint">SPÅR</span><button data-track="all" class="active">Alla</button><button class="track active" data-track="arfo">Arfolitixorin</button><button class="track active" data-track="japan">Japan / Solasia</button><button class="track active" data-track="company">Företaget</button></div></div>
 <div class="timeline-scroll"><div class="timeline" id="timeline">
-<div style="grid-column:1"></div><div class="axis"><span>2024</span><span>2025</span><span>Q1 2026</span><span>Q2 2026</span><span>Q3 2026</span><span>Q4 2026</span><span>Q1 2027</span><span>2027</span><span>2028+</span></div>
+<div style="grid-column:1"></div><div class="axis"><span>2024</span><span>2025</span><span>Q1 2026</span><span>Q2 2026</span><span>Q3 2026</span><span>Q4 2026</span><span>Q1 2027</span><span>Q2 2027</span><span>Q3 2027</span><span>Q4 2027</span><span>2027 · kvartal ej angivet</span><span>Q1 2028</span></div>
 </div></div></section>
 
 <section class="to2-overview" data-surface="paper" data-nav-label="TO2" aria-labelledby="to2-heading">
@@ -1066,12 +1066,12 @@ const milestones=[
  },
  {
   "track": "arfo",
-  "col": 13,
+  "col": 15,
   "status": "future",
   "title": "Fas II: slutliga topline-data",
-  "subtitle": "Äldre vd-prognos: fas II klar i slutet av 2027 · ej återbekräftad",
-  "date": "Q4 2027 · äldre vd-prognos, inte bekräftat datum för slutlig topline",
-  "body": "Isofols vd Petter Segelman Lindqvist uppgav den 4 mars 2026 att fas II-delen kunde förväntas vara klar i slutet av 2027. I en intervju publicerad 11 november 2026 sade han att bolaget siktar på en FÖRSTA resultatavläsning från fas II under hösten 2027. Han angav inget nytt datum för slutlig topline. Placeringen Q4 2027 visar den äldre prognosen för slutförd fas II och ska inte uppfattas som en aktuell eller bekräftad topline-tidpunkt. Första avläsning och slutlig topline är olika händelser; Isofol behöver kommunicera en uppdaterad prognos.",
+  "subtitle": "Efter den första resultatavläsningen",
+  "date": "Q1 2028 · preliminär uppskattning",
+  "body": "Den första resultatavläsningen från fas II ligger i Q4 2027 i tidslinjen, utifrån Isofols vd:s höstprognos i november 2026. Slutliga topline-data placeras tills vidare i Q1 2028. Tidpunkten beror på rekrytering, uppföljning och analys. I mars 2026 bedömde vd att fas II kunde vara klar i slutet av 2027. Den äldre uppgiften gällde slutförande av studiedelen.",
   "url": "https://www.placera.se/telegram/isofol-medical-isofol-medical-planerar-ga-over-till-fas-2-delen-av-studien-med-arfolitixorin-i-2h-2026-vd-20260304",
   "keywords": [
    "fas II",
@@ -1079,7 +1079,7 @@ const milestones=[
    "resultat"
   ],
   "time_basis": "estimated",
-  "time_rationale": "Bolagets vd sade 4 mars 2026 att fas II-delen väntades vara klar i slutet av 2027. Den 11 november 2026 angav han endast hösten 2027 för en första avläsning. Ingen ny tidpunkt för slutlig topline har kommunicerats. Q4 2027 är en kvartalsplacering av den äldre vd-prognosen och inte bekräftad nutida bolagsguidning.",
+  "time_rationale": "Q1 2028 är sidans preliminära uppskattning, ett kvartal efter den första avläsningen i Q4 2027. Bolaget har ännu inte angett en ny tidpunkt för slutliga topline-data.",
   "additional_sources": [
    "https://biostock.se/2026/11/isofol-om-patienter-som-ovantat-blev-operabla-i-cancerstudien/"
   ]
@@ -1174,19 +1174,19 @@ const milestones=[
  },
  {
   "track": "arfo",
-  "col": 14,
+  "col": 11,
   "status": "future",
   "title": "Fas Ib: kongresspresentation",
   "subtitle": "",
-  "date": "2027 · kvartal ej angivet",
+  "date": "Q2 2027 · uppskattad placering",
   "body": "Efter toplineresultaten från fas Ib planerar Isofol att presentera mer utförliga data på en större vetenskaplig kongress under 2027. Kongress och datum har ännu inte angetts.",
-  "time_basis": "company",
-  "time_rationale": "Vd angav endast kalenderåret 2027 i BioStocks sponsrade intervju den 26 november.",
+  "time_basis": "estimated",
+  "time_rationale": "Isofol planerar att presentera data efter fullständiga fas Ib-resultat. Tidslinjen placerar presentationen preliminärt i Q2 2027, efter publiceringen av resultaten i samma kvartal. Kongress och datum är ännu öppna.",
   "url": "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/"
  }
 ];
 const tracks=[['arfo','Arfolitixorin'],['japan','Japan / Solasia'],['company','Företaget']];
-const periods=["2008–17","2018–21","2022","2023","2024","2025","Q1 2026","Q2 2026","Q3 2026","Q4 2026","Q1 2027","Q2 2027","Q3 2027","Q4 2027","2027 · kvartal ej angivet"];
+const periods=["2008–17","2018–21","2022","2023","2024","2025","Q1 2026","Q2 2026","Q3 2026","Q4 2026","Q1 2027","Q2 2027","Q3 2027","Q4 2027","2027 · kvartal ej angivet","Q1 2028"];
 const scheduleChanges=[
  {
   id:'phase-ii-start',track:'arfo',targetTitle:'Fas II-studiestart väntas',
