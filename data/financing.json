@@ -46,12 +46,21 @@
   ],
   "latest_items": [
     {
-      "title": "Equity research Immunovia: PancreaSure traction, raise extends runway - Carlsquare",
-      "date": "2026-12-02",
-      "source": "Carlsquare",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemlDREdzbmQ1Njd6UVQ2Y1VOVWlIVTl1aE9ETDhiOGFiN3NUNUhKSnRxbTVZeVd2QUJHZ2swV0JCemVVYUJ3aTBZRkp6T3ZQaldSeHFZZVhNV2FpU3RTYVRtWUpxSy1weVF5NGRZdUdReWU5bUVQR0RUcldRRUJ0X0VGd2R5R05mbWY1aFVIZXFmVFM5Ync?oc=5",
-      "category": "jämförelsebolag",
+      "title": "Isofol tillförs 37,9 miljoner kronor genom TO2 och garanti - Biostock",
+      "date": "2026-12-03",
+      "source": "Biostock",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUFRlNHgxZGRoMkZwNGV5VkViUzFoaWVxZ3hrTGFGeDgtSmxPUVBlNjVJUnZtSHllMGJLdFR4b3V6OTlEbDU0TFFmUlA0TUY0Ti1KY1pzVHk5TnBOQ2pNMGliNGNjbzIteE5zMzE1XzRxTEtCbXJ1blM5TFVaSUFRdTU3cnBXVWpPWDFON2pRWQ?oc=5",
+      "category": "omvärld",
       "official": false,
+      "signal": "TO2 / befintliga optioner"
+    },
+    {
+      "title": "hem - Isofol Medical",
+      "date": "2026-12-01",
+      "source": "Isofol Medical",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwakZJaUFCV3hoSGNfbkNGdUxaWGlfVm10M2VqYzF1N1AtRHdBbE1xNEZpRnZGMGREa09fMnF4VDRaSGl1X0VOaQ?oc=5",
+      "category": "bolaget",
+      "official": true,
       "signal": "övrigt"
     },
     {
@@ -59,18 +68,18 @@
       "date": "2026-12-01",
       "source": "Börsvärlden",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTENYeXM1bGQxRHdCZzZIOWp0QXdWRjJjSThSdGVndVExcEc3RGx3Z3dBT1c4Qld4UjJ2bzFIcElxUk1UMmxYYk1zQ2YxNnZfcHFvQ0YyVXhrR3dTVWlNQkZTd3NVSml5WWRzMkVrMHczUklfU1RBX3J1a3VXRDA1YlBPTHVPVEZyNURIeTlENm95cTNmYzhJNw?oc=5",
-      "category": "omvärld",
+      "category": "varningssignaler",
       "official": false,
       "signal": "övrigt"
     },
     {
-      "title": "Isofol Medical erhåller toppgaranti på 16,5 miljoner från ABG Sundal Collier för TO2 - Börsvärlden",
-      "date": "2026-11-27",
-      "source": "Börsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVV3OGQ0Tk53X24tZ01aSkh4bHAwbklmTTMydmh0S05femtBeDFSTFNWZDg3VEZUaVZWQUFxODQ3YWhpQmNMeFh1OEptLWtsbktiVmpxcERPOVowd193QzFLRF9rUEtmS1FDU0dCZm1FYVNEVTVfeVJmSDhZU2Q3SnA4Y210TE5Ib2ZkS1FYLThqMFp0bEtyNUpEampMeHoxb3B6eGpOMnJoNGFNbDh2OHEyNnFUV2lZRTB2bw?oc=5",
-      "category": "varningssignaler",
+      "title": "Åtta flaggor totalt för Immunovias nyemission - Affärsvärlden",
+      "date": "2026-11-26",
+      "source": "Affärsvärlden",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXB3V3VYY3RjNFJHYWhKNVVyWWt3SllPODBuczVPa1hfVFJQWkFXRmExWHpEYjMzMHhVaXRxWjNNZVpGa3ppa3Ria1YwM0JxV2MybEVXaHBvc3JxVjJVeTl3cFNKNE56dlNoc09mZjFnS3M2YWJ6RTF6SkpMTTBkQThVYlF1QU5vLWc?oc=5",
+      "category": "jämförelsebolag",
       "official": false,
-      "signal": "TO2 / befintliga optioner"
+      "signal": "emission"
     },
     {
       "title": "Alla kliniska studier - Isofol Medical",
@@ -161,15 +170,6 @@
       "category": "jämförelsebolag",
       "official": false,
       "signal": "emission"
-    },
-    {
-      "title": "Cereno Scientific planerar företrädesemission på 400 miljoner kronor – förlänger lån - Börsvärlden",
-      "date": "2026-11-12",
-      "source": "Börsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGZjdVdjVWNHSURna1VrRWtLQ0xPNHRkV2NRamo4QnlhTEJsbUtpVW9meThLOUpna3dTWVUxMXlWYjZHRjNoaXJuc0JCWUUteERRRWlfd1EwSFBsdFFQT1NKVGpaRHdmSWJSeWJGQVRIVkZxXzFrc19xTFFYRUdSN1ctYWNPRkF1Q05YT0VkN1V3YU9aM1RqcXBLMkM1cS04bzU5Y0tUOG1nSHNranFRcFhPVkpuUQ?oc=5",
-      "category": "jämförelsebolag",
-      "official": false,
-      "signal": "emission"
     }
   ],
   "review_needed": [],
@@ -187,13 +187,13 @@
       "title": "Finansieringshorisonten närmar sig",
       "detail": "Omkring 9.9 månader till modellens konservativa riktmärke 2027-09-30. Det är INTE en verifierad dag då kassan tar slut; bolagets egen prognos och tidsfaktorn är redan inräknade i riskmodellen.",
       "source": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "status": "Beräknad från verifierad bolagsprognos",
       "next_step": "Kontrollera ny likviditetsprognos i kommande kvartalsrapport.",
       "category": "runway"
     }
   ],
-  "alerts_checked_at": "2026-12-03T14:03:46+01:00",
+  "alerts_checked_at": "2026-12-04T12:44:52+01:00",
   "alerts_source_status": "flöden kontrollerade, inte heltäckande",
   "price_confirmation": {
     "date": "2026-11-13",
