@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-04T10:06:03+01:00",
+  "updated_at": "2026-12-04T15:55:35+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,9 +12,33 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-04",
-      "generated_at": "2026-12-04T10:06:03+01:00",
-      "intro": "Veckans tydligaste källanknutna besked: Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission. Dessutom finns 4 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
+      "generated_at": "2026-12-04T15:55:35+01:00",
+      "intro": "Veckans tydligaste källanknutna besked: Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission. Dessutom finns 7 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
+        {
+          "date": "2026-12-01",
+          "title": "hem",
+          "category": "Övrigt",
+          "summary": "",
+          "source": "Isofol Medical",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwakZJaUFCV3hoSGNfbkNGdUxaWGlfVm10M2VqYzF1N1AtRHdBbE1xNEZpRnZGMGREa09fMnF4VDRaSGl1X0VOaQ?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwakZJaUFCV3hoSGNfbkNGdUxaWGlfVm10M2VqYzF1N1AtRHdBbE1xNEZpRnZGMGREa09fMnF4VDRaSGl1X0VOaQ?oc=5",
+              "title": "hem - Isofol Medical",
+              "source": "Isofol Medical",
+              "language": ""
+            }
+          ],
+          "match_titles": [
+            "hem",
+            "hem isofol medical"
+          ],
+          "editorial_verified": false
+        },
         {
           "date": "2026-12-01",
           "title": "Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission",
@@ -83,6 +107,24 @@
           "detail": "Tidigare: Q4 2026 · omkring 1 december (bolagets tidplan). Nu: 1 december 2026. Ändrad status: done.",
           "kind": "milstolpe",
           "url": "https://mfn.se/a/isofol-medical/isofol-erhaller-bruttolikvid-om-37-9-msek-i-samband-med-optionsinlosen-och-garantiatagande-for-teckningsoptioner-av-serie-to2-samt-beslutar-om-riktad-nyemission"
+        },
+        {
+          "title": "Milstolpe uppdaterad: Fas II-studiestart väntas",
+          "detail": "Tidigare: Q4 2026 · bolagets uttalade ambition. Nu: Q1 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
+          "kind": "milstolpe",
+          "url": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026"
+        },
+        {
+          "title": "Milstolpe uppdaterad: Fas II: slutliga topline-data",
+          "detail": "Tidigare: Q4 2027 · äldre vd-prognos, inte bekräftat datum för slutlig topline. Nu: Q1 2028 · preliminär uppskattning. Kvartalsplaceringen eller tidsbedömningen har justerats.",
+          "kind": "milstolpe",
+          "url": "https://www.placera.se/telegram/isofol-medical-isofol-medical-planerar-ga-over-till-fas-2-delen-av-studien-med-arfolitixorin-i-2h-2026-vd-20260304"
+        },
+        {
+          "title": "Milstolpe uppdaterad: Fas Ib: kongresspresentation",
+          "detail": "Tidigare: 2027 · kvartal ej angivet. Nu: Q2 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
+          "kind": "milstolpe",
+          "url": "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/"
         },
         {
           "title": "Milstolpe tillagd: ABG lämnar toppgaranti för TO2",
@@ -405,9 +447,9 @@
             "url": "https://isofolmedical.com/news-press/"
           },
           "Fas II-studiestart väntas": {
-            "date": "Q4 2026 · bolagets uttalade ambition",
+            "date": "Q1 2027 · uppskattad placering",
             "status": "future",
-            "period": "9",
+            "period": "10",
             "url": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026"
           },
           "Japansk studiestart väntas": {
@@ -417,9 +459,9 @@
             "url": "https://www.japantimes.co.jp/country-report/2026/10/19/sweden-report-2026/isofol-solasia-test-promise-effective-chemotherapy/"
           },
           "Fas II: slutliga topline-data": {
-            "date": "Q4 2027 · äldre vd-prognos, inte bekräftat datum för slutlig topline",
+            "date": "Q1 2028 · preliminär uppskattning",
             "status": "future",
-            "period": "13",
+            "period": "15",
             "url": "https://www.placera.se/telegram/isofol-medical-isofol-medical-planerar-ga-over-till-fas-2-delen-av-studien-med-arfolitixorin-i-2h-2026-vd-20260304"
           },
           "TO2: teckningsutfall": {
@@ -453,9 +495,9 @@
             "url": "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/"
           },
           "Fas Ib: kongresspresentation": {
-            "date": "2027 · kvartal ej angivet",
+            "date": "Q2 2027 · uppskattad placering",
             "status": "future",
-            "period": "14",
+            "period": "11",
             "url": "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/"
           }
         }
@@ -474,9 +516,9 @@
         "baseline_date": "2026-11-27",
         "baseline": 0.958,
         "latest_date": "2026-12-04",
-        "latest": 0.972,
-        "change_sek": 0.014,
-        "change_percent": 1.46,
+        "latest": 0.953,
+        "change_sek": -0.005,
+        "change_percent": -0.52,
         "source_url": "https://finance.yahoo.com/quote/ISOFOL.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
