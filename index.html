@@ -1025,12 +1025,12 @@ const milestones=[
  },
  {
   "track": "arfo",
-  "col": 9,
+  "col": 10,
   "status": "future",
   "title": "Fas II-studiestart väntas",
-  "subtitle": "Planerad start · Q4 2026",
-  "date": "Q4 2026 · bolagets uttalade ambition",
-  "body": "Isofol förbereder den utökade fas II-delen med omkring 15–20 center i flera europeiska länder för att undersöka arfolitixorins effekt och säkerhet. I videointervjun i november uppges fortsatt ambition att inleda fas II före årsskiftet 2026/2027. Starten är ännu inte bekräftad och kan förskjutas om förberedelserna tar längre tid. Först ska fas Ib avslutas, dosval fastställas efter säkerhetsgranskning och nödvändiga förberedelser för kliniker och rekrytering slutföras. I intervjun den 26 november beskriver vd ordningen: övergång till fas II när fas Ib avslutas, rapportering av fas Ib-topline, kongresspresentation och sedan en första avläsning från fas II. Intervjun preciserar inget nytt startkvartal.",
+  "subtitle": "Efter dosbeslutet i fas Ib",
+  "date": "Q1 2027 · uppskattad placering",
+  "body": "Isofol förbereder den utökade fas II-delen med omkring 15–20 center i flera europeiska länder för att undersöka arfolitixorins effekt och säkerhet. Tidslinjen placerar studiestarten i Q1 2027, efter säkerhetsgranskningen och dosbeslutet i fas Ib. Starten förutsätter också att studiecentren och rekryteringen är redo.",
   "url": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026",
   "keywords": [
    "phase ii",
@@ -1040,8 +1040,8 @@ const milestones=[
    "first patient",
    "study start"
   ],
-  "time_basis": "company_target",
-  "time_rationale": "Isofols uttalade ambition i november är fas II-start före årsskiftet 2026/2027. Q4 2026 är en planerad tidpunkt, inte en bekräftad start.",
+  "time_basis": "estimated",
+  "time_rationale": "Tidslinjen visade tidigare Q4 2026. Eftersom dosbeslutet nu ligger i Q1 2027 placeras studiestarten efter beslutet i samma kvartal. Q1 2027 är sidans uppskattning.",
   "additional_sources": [
    "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/"
   ]
@@ -1062,7 +1062,7 @@ const milestones=[
    "first patient"
   ],
   "time_basis": "estimated",
-  "time_rationale": "Isofol uppger att Solasias japanska bridging-studie ska löpa parallellt med fas II, men utan offentliggjort startkvartal. Q3 2027 är ett illustrativt uppskattat kvartal som ger viss tid för japanska förberedelser efter möjlig europeisk fas II-start."
+  "time_rationale": "Q2 2027 är den senare delen av det kommunicerade fönstret H1 2027 och ligger efter den uppskattade europeiska fas II-starten i Q1 2027."
  },
  {
   "track": "arfo",
@@ -1188,6 +1188,15 @@ const milestones=[
 const tracks=[['arfo','Arfolitixorin'],['japan','Japan / Solasia'],['company','Företaget']];
 const periods=["2008–17","2018–21","2022","2023","2024","2025","Q1 2026","Q2 2026","Q3 2026","Q4 2026","Q1 2027","Q2 2027","Q3 2027","Q4 2027","2027 · kvartal ej angivet"];
 const scheduleChanges=[
+ {
+  id:'phase-ii-start',track:'arfo',targetTitle:'Fas II-studiestart väntas',
+  originalCol:9,latestCol:10,original:'Q4 2026',latest:'Q1 2027 ≈',shift:'+1 kv',
+  type:'Ändrad uppskattning',description:'Tidslinjen flyttar den beräknade fas II-starten ett kvartal. Dosbeslutet i fas Ib visas först i Q1 2027, följt av fas II-starten samma kvartal. Q1 2027 är sidans uppskattning.',
+  earlierUrl:'https://github.com/steffestygg-boop/isofol/blob/5a642e5672726768da1dee3a36336f295e31ae9c/index.html#L1030-L1044',
+  laterUrl:'https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026',
+  earlierLabel:'Tidigare placering på sidan ↗',
+  laterLabel:'Isofols Q3-rapport om studieförberedelserna ↗'
+ },
  {
   id:'ib-data',track:'arfo',targetTitle:'Fas Ib: fullständiga data',
   originalCol:9,latestCol:11,original:'Q4 2026',latest:'Q2 2027 ≈',shift:'+≈2 kv',
@@ -1333,8 +1342,8 @@ function openDelayModal(change,anchor){
  document.getElementById('modal-body').textContent='Tidigare: '+change.original+' → Senare: '+change.latest+' ('+change.shift+')'+String.fromCharCode(10,10)+change.description;
  const links=document.getElementById('modal-links');links.replaceChildren();
  for(const item of [
-  {url:change.earlierUrl,label:'Äldre tidsplan · källa ↗'},
-  {url:change.laterUrl,label:'Senare tidplan / register · källa ↗'}
+  {url:change.earlierUrl,label:change.earlierLabel||'Äldre tidsplan · källa ↗'},
+  {url:change.laterUrl,label:change.laterLabel||'Senare tidplan / register · källa ↗'}
  ]){
   const el=document.createElement('a');el.href=item.url;el.target='_blank';el.rel='noopener noreferrer';el.textContent=item.label;links.append(el);
  }
