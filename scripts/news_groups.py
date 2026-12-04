@@ -161,7 +161,13 @@ def group_news(items):
         result.append(lead)
     return sorted(result, key=lambda x: x['date'], reverse=True)
 
+def is_homepage_title(title):
+    return re.fullmatch(r"(?:hem|home)(?:\s+[–—-]\s+isofol medical)?", title.strip(), re.I) is not None
+
+
 def group_with_sources(items, other_view):
     included = [dict(item, _included=True) for item in items]
+    news = [item for item in included + list(other_view)
+            if item.get('verified') or not is_homepage_title(item.get('title', ''))]
     return [dict((k, v) for k, v in row.items() if k != '_included')
-            for row in group_news(included + list(other_view)) if row.get('_included')]
+            for row in group_news(news) if row.get('_included')]

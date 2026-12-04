@@ -17,30 +17,6 @@
       "events": [
         {
           "date": "2026-12-01",
-          "title": "hem",
-          "category": "Övrigt",
-          "summary": "",
-          "source": "Isofol Medical",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwakZJaUFCV3hoSGNfbkNGdUxaWGlfVm10M2VqYzF1N1AtRHdBbE1xNEZpRnZGMGREa09fMnF4VDRaSGl1X0VOaQ?oc=5",
-          "verified": false,
-          "origin": "rubrik",
-          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-          "sources": [
-            {
-              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwakZJaUFCV3hoSGNfbkNGdUxaWGlfVm10M2VqYzF1N1AtRHdBbE1xNEZpRnZGMGREa09fMnF4VDRaSGl1X0VOaQ?oc=5",
-              "title": "hem - Isofol Medical",
-              "source": "Isofol Medical",
-              "language": ""
-            }
-          ],
-          "match_titles": [
-            "hem",
-            "hem isofol medical"
-          ],
-          "editorial_verified": false
-        },
-        {
-          "date": "2026-12-01",
           "title": "Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission",
           "category": "Emission och finansiering",
           "summary": "59,2 % av TO2 nyttjades och gav 22,4 Mkr i betald bruttolikvid. Den beslutade ABG-emissionen för resterande 40,8 % motsvarar 15,5 Mkr. Betalning för ABG-emissionen är obekräftad i beskedet. För båda delarna tillsammans anger Isofol 37,9 Mkr brutto och uppskattar 34,0 Mkr netto efter cirka 3,9 Mkr i kostnader.",

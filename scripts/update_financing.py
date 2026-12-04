@@ -21,6 +21,7 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 from risk_signals import combined_signals
+from news_groups import is_homepage_title
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 MODEL_PATH = ROOT / "data" / "financing_model.json"
@@ -189,6 +190,8 @@ def main() -> None:
     seen: set[str] = set()
     unique: list[dict] = []
     for item in sorted(all_items, key=lambda x: x.get("date", ""), reverse=True):
+        if is_homepage_title(item["title"]):
+            continue
         if item["category"] != "jämförelsebolag" and not re.search(r"isofol|arfolitixorin|to2", item["title"], re.I):
             continue
         key = normalize_title(item["title"])
