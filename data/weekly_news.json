@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-05T09:49:12+01:00",
+  "updated_at": "2026-12-05T09:49:59+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-11-30",
       "end": "2026-12-05",
-      "generated_at": "2026-12-05T09:49:12+01:00",
+      "generated_at": "2026-12-05T09:49:59+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission. Dessutom finns 7 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -85,10 +85,10 @@
           "url": "https://mfn.se/a/isofol-medical/isofol-erhaller-bruttolikvid-om-37-9-msek-i-samband-med-optionsinlosen-och-garantiatagande-for-teckningsoptioner-av-serie-to2-samt-beslutar-om-riktad-nyemission"
         },
         {
-          "title": "Milstolpe uppdaterad: Fas Ib: kongresspresentation",
-          "detail": "Tidigare: 2027 · kvartal ej angivet. Nu: Q2 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
+          "title": "Milstolpe uppdaterad: Fas II-studiestart väntas",
+          "detail": "Tidigare: Q4 2026 · bolagets uttalade ambition. Nu: Q1 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
           "kind": "milstolpe",
-          "url": "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/"
+          "url": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026"
         },
         {
           "title": "Milstolpe uppdaterad: Fas II: slutliga topline-data",
@@ -97,10 +97,10 @@
           "url": "https://www.placera.se/telegram/isofol-medical-isofol-medical-planerar-ga-over-till-fas-2-delen-av-studien-med-arfolitixorin-i-2h-2026-vd-20260304"
         },
         {
-          "title": "Milstolpe uppdaterad: Fas II-studiestart väntas",
-          "detail": "Tidigare: Q4 2026 · bolagets uttalade ambition. Nu: Q1 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
+          "title": "Milstolpe uppdaterad: Fas Ib: kongresspresentation",
+          "detail": "Tidigare: 2027 · kvartal ej angivet. Nu: Q2 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
           "kind": "milstolpe",
-          "url": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026"
+          "url": "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/"
         },
         {
           "title": "Milstolpe tillagd: ABG lämnar toppgaranti för TO2",
