@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-04T15:55:35+01:00",
+  "updated_at": "2026-12-05T09:49:12+01:00",
   "latest_week": "2026-W49",
   "weeks": [
     {
@@ -11,8 +11,8 @@
       "week": 49,
       "year": 2026,
       "start": "2026-11-30",
-      "end": "2026-12-04",
-      "generated_at": "2026-12-04T15:55:35+01:00",
+      "end": "2026-12-05",
+      "generated_at": "2026-12-05T09:49:12+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission. Dessutom finns 7 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -70,7 +70,7 @@
       "updates": [
         {
           "title": "Emissionsbarometern uppdaterad",
-          "detail": "Jämfört med förra veckoutgåvan: 3 mån 9,4 % (-0,8 procentenheter); 6 mån 21,9 % (-1,8 procentenheter); 12 mån 49,8 % (-3,5 procentenheter).",
+          "detail": "Jämfört med förra veckoutgåvan: 3 mån 9,5 % (-0,7 procentenheter); 6 mån 21,9 % (-1,8 procentenheter); 12 mån 49,9 % (-3,4 procentenheter).",
           "kind": "finansiering"
         },
         {
@@ -85,10 +85,10 @@
           "url": "https://mfn.se/a/isofol-medical/isofol-erhaller-bruttolikvid-om-37-9-msek-i-samband-med-optionsinlosen-och-garantiatagande-for-teckningsoptioner-av-serie-to2-samt-beslutar-om-riktad-nyemission"
         },
         {
-          "title": "Milstolpe uppdaterad: Fas II-studiestart väntas",
-          "detail": "Tidigare: Q4 2026 · bolagets uttalade ambition. Nu: Q1 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
+          "title": "Milstolpe uppdaterad: Fas Ib: kongresspresentation",
+          "detail": "Tidigare: 2027 · kvartal ej angivet. Nu: Q2 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
           "kind": "milstolpe",
-          "url": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026"
+          "url": "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/"
         },
         {
           "title": "Milstolpe uppdaterad: Fas II: slutliga topline-data",
@@ -97,10 +97,10 @@
           "url": "https://www.placera.se/telegram/isofol-medical-isofol-medical-planerar-ga-over-till-fas-2-delen-av-studien-med-arfolitixorin-i-2h-2026-vd-20260304"
         },
         {
-          "title": "Milstolpe uppdaterad: Fas Ib: kongresspresentation",
-          "detail": "Tidigare: 2027 · kvartal ej angivet. Nu: Q2 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
+          "title": "Milstolpe uppdaterad: Fas II-studiestart väntas",
+          "detail": "Tidigare: Q4 2026 · bolagets uttalade ambition. Nu: Q1 2027 · uppskattad placering. Kvartalsplaceringen eller tidsbedömningen har justerats.",
           "kind": "milstolpe",
-          "url": "https://biostock.se/2026/11/isofols-vd-kommenterar-samarbetet-med-lonza-inom-cerebral-folatbrist/"
+          "url": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026"
         },
         {
           "title": "Milstolpe tillagd: ABG lämnar toppgaranti för TO2",
@@ -111,18 +111,18 @@
       ],
       "omitted_events": 0,
       "finance_snapshot": {
-        "risk_3": 9.4,
+        "risk_3": 9.5,
         "risk_6": 21.9,
-        "risk_12": 49.8,
-        "risk_as_of": "2026-12-02T10:48:07+01:00",
+        "risk_12": 49.9,
+        "risk_as_of": "2026-12-04T16:29:51+01:00",
         "emission_status": "",
         "explanation": "Lägesbild vid sammanställningen, inte ett påstående om att siffrorna offentliggjordes denna vecka."
       },
       "snapshot": {
-        "risk_3": 9.4,
+        "risk_3": 9.5,
         "risk_6": 21.9,
-        "risk_12": 49.8,
-        "risk_as_of": "2026-12-02T10:48:07+01:00",
+        "risk_12": 49.9,
+        "risk_as_of": "2026-12-04T16:29:51+01:00",
         "model_version": "1.3.0-to2-outcome",
         "model_fingerprint": "6bb8dfb07dcb67fd",
         "emission_status": "",
@@ -492,9 +492,9 @@
         "baseline_date": "2026-11-27",
         "baseline": 0.958,
         "latest_date": "2026-12-04",
-        "latest": 0.953,
-        "change_sek": -0.005,
-        "change_percent": -0.52,
+        "latest": 0.974,
+        "change_sek": 0.016,
+        "change_percent": 1.67,
         "source_url": "https://finance.yahoo.com/quote/ISOFOL.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
