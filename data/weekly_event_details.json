@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-07",
   "editorial_policy": "Kort med konkreta tal direkt. Fördjupning i klickbar dialog. Redaktionella uppgifter källgranskade mot varje primärkälla. Framtida RSS-rubriker får inte automatiskt felaktiga fakta.",
   "by_title": {
     "ABG höjer efter Q3": {
@@ -164,6 +164,19 @@
         "360 355 551 aktier efter registrering",
         "11,06 % total utspädning"
       ]
+    },
+    "Isofols vd om fas Ib: tre patienter kvar och rekryteringsmål i januari": {
+      "title": "Isofols vd om fas Ib: tre patienter kvar och rekryteringsmål i januari",
+      "summary": "Vid ABG:s investerardag den 3 december uppgav Isofols vd att tre patienter återstod på högsta dosnivån. Huvudprövarens mål är att rekrytera dem i januari 2027, förutsatt att de uppfyller studiekriterierna.",
+      "details": "Vd räknade därefter med omkring en månads behandling och ett par veckor för datortomografi och uppföljning. Säkerhetsgranskning och val av doser föregår fas II. Vd beskrev en start i början av 2027 utan exakt datum samt en europeisk fas II-del med omkring 60 patienter i fyra länder och en japansk bryggstudie med cirka 27–30 patienter. Den europeiska delen har en kontrollarm med standardbehandling. Tidigare fas Ib-observationer kommer från en liten öppen studie.",
+      "importance": "Januari gäller rekryteringen till fas Ib. Q1 2027 är sidans uppskattning för fas II-start. Vd:s uppskattning om miljardpotential i USA förutsätter en kliniskt meningsfull effektskillnad mot standardbehandling.",
+      "key_facts": [
+        "3 december 2026: ABG Sundal Collier Investor Days",
+        "Tre patienter kvar på 500 mg/m² enligt vd vid presentationen",
+        "Januari 2027: huvudprövarens mål för återstående rekrytering",
+        "Fas II: omkring 60 patienter i Europa och 27–30 i den japanska bryggstudien enligt presentationen"
+      ],
+      "source_url": "https://cr.abgsc.com/foretag/isofol-medical/Media/2026/12/isofol-medical-company-presentation-with-ceo-petter-segelman-lindqvist/"
     }
   }
 }

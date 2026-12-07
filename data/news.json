@@ -3,6 +3,50 @@
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
+      "date": "2026-12-03",
+      "title": "Isofols vd om fas Ib: tre patienter kvar och rekryteringsmål i januari",
+      "category": "Klinisk utveckling",
+      "summary": "Vid ABG:s investerardag den 3 december uppgav Isofols vd att tre patienter återstod på högsta dosnivån. Huvudprövarens mål är att rekrytera dem i januari 2027, förutsatt att de uppfyller studiekriterierna.",
+      "source": "Isofol Medical · ABG Investor Days",
+      "url": "https://cr.abgsc.com/foretag/isofol-medical/Media/2026/12/isofol-medical-company-presentation-with-ceo-petter-segelman-lindqvist/",
+      "verified": true,
+      "origin": "källgranskad",
+      "source_note": "Vd-presentation och frågestund den 3 december 2026",
+      "details": "Vd räknade därefter med omkring en månads behandling och ett par veckor för datortomografi och uppföljning. Säkerhetsgranskning och val av doser föregår fas II. Vd beskrev en start i början av 2027 utan exakt datum samt en europeisk fas II-del med omkring 60 patienter i fyra länder och en japansk bryggstudie med cirka 27–30 patienter. Den europeiska delen har en kontrollarm med standardbehandling. Tidigare fas Ib-observationer kommer från en liten öppen studie.",
+      "importance": "Januari gäller rekryteringen till fas Ib. Q1 2027 är sidans uppskattning för fas II-start. Vd:s uppskattning om miljardpotential i USA förutsätter en kliniskt meningsfull effektskillnad mot standardbehandling.",
+      "editorial_verified": true,
+      "key_facts": [
+        "3 december 2026: ABG Sundal Collier Investor Days",
+        "Tre patienter kvar på 500 mg/m² enligt vd vid presentationen",
+        "Januari 2027: huvudprövarens mål för återstående rekrytering",
+        "Fas II: omkring 60 patienter i Europa och 27–30 i den japanska bryggstudien enligt presentationen"
+      ],
+      "sources": [
+        {
+          "url": "https://cr.abgsc.com/foretag/isofol-medical/Media/2026/12/isofol-medical-company-presentation-with-ceo-petter-segelman-lindqvist/",
+          "title": "Isofol Medical – vd-presentation hos ABG Sundal Collier",
+          "source": "ABG Sundal Collier",
+          "language": "sv"
+        },
+        {
+          "url": "https://efn.se/isofol-narmar-sig-avgorande-fas-ser-miljardpotential-i-usa",
+          "title": "Isofol närmar sig avgörande fas – ser miljardpotential i USA",
+          "source": "Direkt / EFN",
+          "language": "sv"
+        },
+        {
+          "url": "https://www.mfn.se/a/isofol-medical/isofol-provides-a-new-update-on-the-ongoing-phase-ib-ii-clinical-study-of-arfolitixorin.iframe",
+          "title": "Isofols fas Ib/II-uppdatering den 10 november",
+          "source": "Isofol Medical",
+          "language": "en"
+        }
+      ],
+      "match_titles": [
+        "isofol närmar sig avgörande fas ser miljardpotential i usa",
+        "isofol medical company presentation with ceo petter segelman lindqvist"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "title": "Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission",
       "category": "Emission och finansiering",
