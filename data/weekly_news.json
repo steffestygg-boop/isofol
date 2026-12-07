@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-07T10:29:12+01:00",
+  "updated_at": "2026-12-07T13:27:57+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,9 +12,33 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-07",
-      "generated_at": "2026-12-07T10:29:12+01:00",
-      "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
-      "events": [],
+      "generated_at": "2026-12-07T13:27:57+01:00",
+      "intro": "En framträdande nyhetsrubrik: Isofol Medical - Company presentation with CEO Petter Segelman Lindqvist - Placera.se. Innehållet i artikeln behöver kontrolleras mot originalkällan. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "title": "Isofol Medical - Company presentation with CEO Petter Segelman Lindqvist - Placera.se",
+          "category": "Övrigt",
+          "summary": "",
+          "source": "Placera.se",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXRFMnNDNkIyRmdzWkhmbkpCa1hYT1NPbkJrTzBOd0gtVlV4enRkaDExem9kMGRXb2o4djhKeXhGZG9icEREaXlVbnlhV09xQXNXMDN6VXpHUWFZUVZuVjNVM1A2UkFlY1BORWZqX1VnaTk5Rnd1UVBSUzNIaHJ0SEhyM3F4OTNmYUdPQUFWT19jOEEyY3BraWNtZ2VadVNNZkk2Z1dRMnQ3MkFMYk91dzk2cnJxaFNxdkZpREdjT1QyQXFZTVdzWkV1eE83Y00?oc=5",
+          "verified": false,
+          "origin": "rubrik",
+          "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
+          "sources": [
+            {
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXRFMnNDNkIyRmdzWkhmbkpCa1hYT1NPbkJrTzBOd0gtVlV4enRkaDExem9kMGRXb2o4djhKeXhGZG9icEREaXlVbnlhV09xQXNXMDN6VXpHUWFZUVZuVjNVM1A2UkFlY1BORWZqX1VnaTk5Rnd1UVBSUzNIaHJ0SEhyM3F4OTNmYUdPQUFWT19jOEEyY3BraWNtZ2VadVNNZkk2Z1dRMnQ3MkFMYk91dzk2cnJxaFNxdkZpREdjT1QyQXFZTVdzWkV1eE83Y00?oc=5",
+              "title": "Isofol Medical - Company presentation with CEO Petter Segelman Lindqvist - Placera.se",
+              "source": "Placera.se",
+              "language": "en"
+            }
+          ],
+          "match_titles": [
+            "isofol medical company presentation with ceo petter segelman lindqvist placera se"
+          ],
+          "editorial_verified": false
+        }
+      ],
       "updates": [
         {
           "title": "Emissionsbarometern uppdaterad",
@@ -405,9 +429,9 @@
         "baseline_date": "2026-12-04",
         "baseline": 0.974,
         "latest_date": "2026-12-07",
-        "latest": 0.935,
-        "change_sek": -0.039,
-        "change_percent": -4.0,
+        "latest": 0.948,
+        "change_sek": -0.026,
+        "change_percent": -2.67,
         "source_url": "https://finance.yahoo.com/quote/ISOFOL.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
