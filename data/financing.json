@@ -46,6 +46,15 @@
   ],
   "latest_items": [
     {
+      "title": "Isofol Medical - Company presentation with CEO Petter Segelman Lindqvist - Placera.se",
+      "date": "2026-12-07",
+      "source": "Placera.se",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXRFMnNDNkIyRmdzWkhmbkpCa1hYT1NPbkJrTzBOd0gtVlV4enRkaDExem9kMGRXb2o4djhKeXhGZG9icEREaXlVbnlhV09xQXNXMDN6VXpHUWFZUVZuVjNVM1A2UkFlY1BORWZqX1VnaTk5Rnd1UVBSUzNIaHJ0SEhyM3F4OTNmYUdPQUFWT19jOEEyY3BraWNtZ2VadVNNZkk2Z1dRMnQ3MkFMYk91dzk2cnJxaFNxdkZpREdjT1QyQXFZTVdzWkV1eE83Y00?oc=5",
+      "category": "omvärld",
+      "official": false,
+      "signal": "övrigt"
+    },
+    {
       "title": "Isofol tillförs 37,9 miljoner kronor genom TO2 och garanti - Biostock",
       "date": "2026-12-03",
       "source": "Biostock",
@@ -62,15 +71,6 @@
       "category": "varningssignaler",
       "official": false,
       "signal": "övrigt"
-    },
-    {
-      "title": "Åtta flaggor totalt för Immunovias nyemission - Affärsvärlden",
-      "date": "2026-11-26",
-      "source": "Affärsvärlden",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXB3V3VYY3RjNFJHYWhKNVVyWWt3SllPODBuczVPa1hfVFJQWkFXRmExWHpEYjMzMHhVaXRxWjNNZVpGa3ppa3Ria1YwM0JxV2MybEVXaHBvc3JxVjJVeTl3cFNKNE56dlNoc09mZjFnS3M2YWJ6RTF6SkpMTTBkQThVYlF1QU5vLWc?oc=5",
-      "category": "jämförelsebolag",
-      "official": false,
-      "signal": "emission"
     },
     {
       "title": "Alla kliniska studier - Isofol Medical",
@@ -193,7 +193,7 @@
       "category": "runway"
     }
   ],
-  "alerts_checked_at": "2026-12-07T09:59:49+01:00",
+  "alerts_checked_at": "2026-12-07T12:42:27+01:00",
   "alerts_source_status": "flöden kontrollerade, inte heltäckande",
   "price_confirmation": {
     "date": "2026-11-13",
