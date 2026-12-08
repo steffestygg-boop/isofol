@@ -5,6 +5,7 @@ from urllib.parse import urlsplit
 
 # Curated matches for headlines that describe the same event in different words.
 STORIES = (
+    (r'2026-12-0[37]', r'^isofol medical\s+-\s+company presentation with ceo petter segelman lindqvist(?:\s+-\s+placera\.se)?$', 'Isofols vd om fas Ib: tre patienter kvar och rekryteringsmål i januari'),
     (r'2026-12-0[13]', r'isofol.*(?:options(?:in)?lösen|to2.*utfall|exercise of warrants|utfall.*to2|tillförs 37,9 miljoner kronor genom to2 och garanti)', 'Isofols TO2-utfall: 22,4 Mkr betalt och 15,5 Mkr i beslutad ABG-emission'),
     (r'2026-11-(30)|2026-12-01', r'söderström|kliver av styrelsen|valberedning presenterar.*styrelse|nomination committee presents proposal', 'Cerenos vd avböjer omval till styrelsen – Joakim Söderström föreslås som ordförande'),
     (r'2026-11-27', r'anders svensson.*(?:ordförande|chairman)|tillförordnad styrelseordförande', 'Anders Svensson blir tillförordnad ordförande i Cereno'),

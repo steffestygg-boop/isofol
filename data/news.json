@@ -3,28 +3,6 @@
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
-      "date": "2026-12-07",
-      "title": "Isofol Medical - Company presentation with CEO Petter Segelman Lindqvist - Placera.se",
-      "category": "Övrigt",
-      "summary": "",
-      "source": "Placera.se",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXRFMnNDNkIyRmdzWkhmbkpCa1hYT1NPbkJrTzBOd0gtVlV4enRkaDExem9kMGRXb2o4djhKeXhGZG9icEREaXlVbnlhV09xQXNXMDN6VXpHUWFZUVZuVjNVM1A2UkFlY1BORWZqX1VnaTk5Rnd1UVBSUzNIaHJ0SEhyM3F4OTNmYUdPQUFWT19jOEEyY3BraWNtZ2VadVNNZkk2Z1dRMnQ3MkFMYk91dzk2cnJxaFNxdkZpREdjT1QyQXFZTVdzWkV1eE83Y00?oc=5",
-      "verified": false,
-      "origin": "rubrik",
-      "source_note": "Automatiskt insamlad rubrik – originalartikeln har inte fullständigt faktagranskats",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcXRFMnNDNkIyRmdzWkhmbkpCa1hYT1NPbkJrTzBOd0gtVlV4enRkaDExem9kMGRXb2o4djhKeXhGZG9icEREaXlVbnlhV09xQXNXMDN6VXpHUWFZUVZuVjNVM1A2UkFlY1BORWZqX1VnaTk5Rnd1UVBSUzNIaHJ0SEhyM3F4OTNmYUdPQUFWT19jOEEyY3BraWNtZ2VadVNNZkk2Z1dRMnQ3MkFMYk91dzk2cnJxaFNxdkZpREdjT1QyQXFZTVdzWkV1eE83Y00?oc=5",
-          "title": "Isofol Medical - Company presentation with CEO Petter Segelman Lindqvist - Placera.se",
-          "source": "Placera.se",
-          "language": "en"
-        }
-      ],
-      "match_titles": [
-        "isofol medical company presentation with ceo petter segelman lindqvist placera se"
-      ]
-    },
-    {
       "date": "2026-12-03",
       "title": "Isofols vd om fas Ib: tre patienter kvar och rekryteringsmål i januari",
       "category": "Klinisk utveckling",
@@ -55,10 +33,17 @@
           "title": "Isofol närmar sig avgörande fas – ser miljardpotential i USA",
           "source": "Direkt / EFN",
           "language": "sv"
+        },
+        {
+          "url": "https://cr.abgsc.com/artiklar/2026/11/abgsc-investor-days-2-3-december",
+          "title": "ABGSC Investor Days 2–3 december – program",
+          "source": "ABG Sundal Collier",
+          "language": "en"
         }
       ],
       "match_titles": [
         "isofol medical company presentation with ceo petter segelman lindqvist",
+        "isofol medical company presentation with ceo petter segelman lindqvist placera se",
         "isofol medical vd presentation hos abg sundal collier",
         "isofol närmar sig avgörande fas ser miljardpotential i usa",
         "isofols fas ib ii uppdatering den 10 november",
