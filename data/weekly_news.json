@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-08T10:02:42+01:00",
+  "updated_at": "2026-12-08T15:53:07+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-08",
-      "generated_at": "2026-12-08T10:02:42+01:00",
+      "generated_at": "2026-12-08T15:53:07+01:00",
       "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [],
       "updates": [
@@ -405,9 +405,9 @@
         "baseline_date": "2026-12-04",
         "baseline": 0.974,
         "latest_date": "2026-12-08",
-        "latest": 0.957,
-        "change_sek": -0.017,
-        "change_percent": -1.75,
+        "latest": 0.958,
+        "change_sek": -0.016,
+        "change_percent": -1.64,
         "source_url": "https://finance.yahoo.com/quote/ISOFOL.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
@@ -443,15 +443,10 @@
               "title": "Isofol närmar sig avgörande fas – ser miljardpotential i USA",
               "source": "Direkt / EFN",
               "language": "sv"
-            },
-            {
-              "url": "https://cr.abgsc.com/artiklar/2026/11/abgsc-investor-days-2-3-december",
-              "title": "ABGSC Investor Days 2–3 december – program",
-              "source": "ABG Sundal Collier",
-              "language": "en"
             }
           ],
           "match_titles": [
+            "abgsc investor days 2 3 december program",
             "isofol medical company presentation with ceo petter segelman lindqvist",
             "isofol medical company presentation with ceo petter segelman lindqvist placera se",
             "isofol medical vd presentation hos abg sundal collier",
