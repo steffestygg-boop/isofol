@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-09T10:53:31+01:00",
+  "updated_at": "2026-12-09T16:29:21+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-09",
-      "generated_at": "2026-12-09T10:53:31+01:00",
+      "generated_at": "2026-12-09T16:29:21+01:00",
       "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [],
       "updates": [
@@ -405,9 +405,9 @@
         "baseline_date": "2026-12-04",
         "baseline": 0.974,
         "latest_date": "2026-12-09",
-        "latest": 0.99,
-        "change_sek": 0.016,
-        "change_percent": 1.64,
+        "latest": 0.96,
+        "change_sek": -0.014,
+        "change_percent": -1.44,
         "source_url": "https://finance.yahoo.com/quote/ISOFOL.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
