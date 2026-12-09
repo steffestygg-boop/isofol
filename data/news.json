@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:02:16+01:00",
+  "updated_at": "2026-12-09T10:53:09+01:00",
   "feed": "Bolagens pressmeddelanden, källgranskade notiser och nyhetsrubriker",
   "items": [
     {
@@ -33,15 +33,10 @@
           "title": "Isofol närmar sig avgörande fas – ser miljardpotential i USA",
           "source": "Direkt / EFN",
           "language": "sv"
-        },
-        {
-          "url": "https://cr.abgsc.com/artiklar/2026/11/abgsc-investor-days-2-3-december",
-          "title": "ABGSC Investor Days 2–3 december – program",
-          "source": "ABG Sundal Collier",
-          "language": "en"
         }
       ],
       "match_titles": [
+        "abgsc investor days 2 3 december program",
         "isofol medical company presentation with ceo petter segelman lindqvist",
         "isofol medical company presentation with ceo petter segelman lindqvist placera se",
         "isofol medical vd presentation hos abg sundal collier",
