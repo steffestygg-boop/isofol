@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-11T10:47:59+01:00",
+  "updated_at": "2026-12-11T10:48:37+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -12,7 +12,7 @@
       "year": 2026,
       "start": "2026-12-07",
       "end": "2026-12-11",
-      "generated_at": "2026-12-11T10:47:59+01:00",
+      "generated_at": "2026-12-11T10:48:37+01:00",
       "intro": "Veckans uppdateringar gäller främst analys och bevakade nyckeltal. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [],
       "updates": [
@@ -1018,11 +1018,18 @@
               "title": "Isofol om Lonza-samarbetet och studiebeskeden under 2027",
               "source": "BioStock · sponsrad vd-intervju",
               "language": "sv"
+            },
+            {
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNHV1U0E2S2ZWUmh4TnQwM3UzeFB1TFVLQXFhZHZ0YnpoNE9ySGNSS09FU0g5OExqRWFZQVpCY2xwRWN1M0VHcDBlbU5TLVhfcTB4MlRFcVJHUzZuZDl3YzlwRFR2ejBtYVFXX05pcHVISnVNZjI4eFR1UUlNclZlbzllZHZvMHZqQjNEU3JyUlJmYkdQU1BfTE53empWLVhaLXRwQXFCeEJlNUZTeTY4RnZhM00?oc=5",
+              "title": "Isofol Medical inleder samarbete med Lonza om ny formulering av arfolitixorin",
+              "source": "Börsvärlden",
+              "language": "sv"
             }
           ],
           "match_titles": [
             "isofol enters collaboration with lonza to develop a new spray dried formulation of arfolitixorin for cerebral folate deficiency",
             "isofol inleder samarbete med lonza för utveckling av en ny spraytorkad formulering av arfolitixorin för cerebral folatbrist",
+            "isofol medical inleder samarbete med lonza om ny formulering av arfolitixorin",
             "isofol och lonza utvärderar ny formulering vid cerebral folatbrist",
             "isofol om lonza samarbetet och studiebeskeden under 2027",
             "isofols vd kommenterar samarbetet med lonza inom cerebral folatbrist"
