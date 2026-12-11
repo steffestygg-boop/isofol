@@ -81,6 +81,11 @@ def refresh(page):
                     count = number(content, label)
                     if count <= 0:
                         raise ValueError("Unexpected count")
+                    # Nordnet's December 11 flagging notice confirms 360,355,551
+                    # after TO2 and the ABG issue. Ignore either pre-issue count
+                    # while the market feed catches up.
+                    if key == "shares" and count in (320_491_623, 344_088_299):
+                        continue
                     value = f"{count:,}".replace(",", " ")
                     source = "Nordnet / FactSet" if key == "shares" else key + " · Börskollen"
                 html = f'<strong>{value}</strong><a href="{escape(url)}" target="_blank" rel="noopener">{source} · avläst {today}</a>'

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-11",
   "editorial_policy": "Kort med konkreta tal direkt. Fördjupning i klickbar dialog. Redaktionella uppgifter källgranskade mot varje primärkälla. Framtida RSS-rubriker får inte automatiskt felaktiga fakta.",
   "by_title": {
     "ABG höjer efter Q3": {
@@ -177,6 +177,12 @@
         "Fas II: omkring 60 patienter i Europa och 27–30 i den japanska bryggstudien enligt presentationen"
       ],
       "source_url": "https://cr.abgsc.com/foretag/isofol-medical/Media/2026/12/isofol-medical-company-presentation-with-ceo-petter-segelman-lindqvist/"
+    },
+    "Finansinspektionen: Flaggningsmeddelande i Isofol Medical AB (publ)": {
+      "title": "Isofol har 360 355 551 aktier enligt Nordnets flaggning",
+      "summary": "Flaggningsanmälan anger 360 355 551 aktier och röster efter registrerad nyemission. Nordnet rapporterar ett indirekt innehav på 22 779 042 aktier, motsvarande 6,32 %.",
+      "details": "Anmälan publicerades den 11 december och avser ett köp den 10 december. Det tidigare aktieantalet var 320 491 623. Ökningen med 39 863 928 aktier motsvarar TO2-inlösen och ABG-emissionen enligt Isofols utfallsbesked. Den sammanlagda utspädningen för den som inte deltog är cirka 11,06 %. Flaggningen redovisar aktier och röster. Kassabryggan kräver separat underlag om ABG-likviden.",
+      "source_url": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-isofol-medical-ab-publ-0e2fa1ee"
     }
   }
 }

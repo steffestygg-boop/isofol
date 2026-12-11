@@ -11,6 +11,20 @@ MARKET = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MARKET)
 
 
+class MarketShareCountTests(unittest.TestCase):
+    def test_share_refresh_ignores_pre_issue_counts_and_accepts_new_counts(self):
+        page = (ROOT / "index.html").read_text(encoding="utf-8")
+        field = r"<!-- market:shares -->(.*?)<!-- /market:shares -->"
+        for count, expected in ((320_491_623, "360 355 551"),
+                                (344_088_299, "360 355 551"),
+                                (370_000_000, "370 000 000")):
+            with self.subTest(count=count):
+                feed = f"{MARKET.COMPANY} Antal aktier {count}"
+                with patch.object(MARKET, "fetch", side_effect=lambda url: feed if url == MARKET.NORDNET else ""):
+                    updated = MARKET.refresh(page)
+                self.assertIn(f"<strong>{expected}</strong>", re.search(field, updated, re.S)[1])
+
+
 class MarketShortTests(unittest.TestCase):
     def test_only_equally_recent_or_newer_short_positions_replace_existing_value(self):
         page = (ROOT / "index.html").read_text(encoding="utf-8")
