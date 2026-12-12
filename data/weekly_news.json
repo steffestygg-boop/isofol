@@ -3,7 +3,7 @@
   "company": "Isofol Medical",
   "timezone": "Europe/Stockholm",
   "schedule": "Varje dag kl. 09:00 Europe/Stockholm med extra kontroll på eftermiddagen; ISO-vecka från måndag",
-  "updated_at": "2026-12-11T16:23:39+01:00",
+  "updated_at": "2026-12-12T10:21:08+01:00",
   "latest_week": "2026-W50",
   "weeks": [
     {
@@ -11,8 +11,8 @@
       "week": 50,
       "year": 2026,
       "start": "2026-12-07",
-      "end": "2026-12-11",
-      "generated_at": "2026-12-11T16:23:39+01:00",
+      "end": "2026-12-12",
+      "generated_at": "2026-12-12T10:21:08+01:00",
       "intro": "Veckans tydligaste källanknutna besked: Isofol har 360 355 551 aktier enligt Nordnets flaggning. Dessutom finns 1 noterade förändringar i sidans finansieringsanalys eller milstolpar.",
       "events": [
         {
@@ -433,9 +433,9 @@
         "baseline_date": "2026-12-04",
         "baseline": 0.974,
         "latest_date": "2026-12-11",
-        "latest": 0.944,
-        "change_sek": -0.03,
-        "change_percent": -3.08,
+        "latest": 0.968,
+        "change_sek": -0.006,
+        "change_percent": -0.62,
         "source_url": "https://finance.yahoo.com/quote/ISOFOL.ST/history/",
         "note": "Jämfört med föregående handelsveckas sista stängningskurs. Fördröjda dagsstängningar, inte realtid."
       }
