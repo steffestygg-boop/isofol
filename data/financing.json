@@ -55,15 +55,6 @@
       "signal": "övrigt"
     },
     {
-      "title": "BioInvents företrädesemission i december 2026 – datum och villkor - HurBra.se",
-      "date": "2026-12-08",
-      "source": "HurBra.se",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xbnlOZEZRenN3N0tWRENiaW9DQ0k2ZDVHTHNIc2x1aENiS21lOW5IdnhRNDJZUm5uXzdXS29xUEFxbTNjZ0g2Z2lYSVdvRXBnMUp2VmxRZFpFTmRVRUJIT29MOFpYQjJscXB4TWRn?oc=5",
-      "category": "jämförelsebolag",
-      "official": false,
-      "signal": "emission"
-    },
-    {
       "title": "Alvotech's triple, Lundbeck's rally and Cinclus Pharma's GERD success – the Nordic Pulse | 2026:49 - Biostock",
       "date": "2026-12-07",
       "source": "Biostock",
@@ -97,6 +88,15 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aT2JubUNJSXNWTlZObDhCRzB1M3ZjMXpyanhMdzVkZndYM3R3UzVEc21IM3kwT2JvUkJyUWJEa1RXRkRaVzdhdjdOWTNCZGNxR3lfWW50dWltQUhHbV9lbFpmdFg3aHlscVQ3Mm96U2hWNWZuSTJOblgxdkM5QQ?oc=5",
       "category": "jämförelsebolag",
       "official": false,
+      "signal": "övrigt"
+    },
+    {
+      "title": "Om arfolitixorin - Isofol Medical",
+      "date": "2026-11-27",
+      "source": "Isofol Medical",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uWngyTU9URWZSR2s1dmNvV3VUOHA2eXFTUkhjS0lVckp6NnlfWE14b2lxdWVGMkhHZnBObWw4TF9KRDZJbGVPMldEeTJiR3M1N0dIbWZMdHJITE43T1hqQVZqUDNVTzJjZzdaSmkzZmsyQW9sMFJjZg?oc=5",
+      "category": "bolaget",
+      "official": true,
       "signal": "övrigt"
     },
     {
@@ -172,17 +172,7 @@
       "signal": "övrigt"
     }
   ],
-  "review_needed": [
-    {
-      "title": "BioInvents företrädesemission i december 2026 – datum och villkor - HurBra.se",
-      "date": "2026-12-08",
-      "source": "HurBra.se",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xbnlOZEZRenN3N0tWRENiaW9DQ0k2ZDVHTHNIc2x1aENiS21lOW5IdnhRNDJZUm5uXzdXS29xUEFxbTNjZ0g2Z2lYSVdvRXBnMUp2VmxRZFpFTmRVRUJIT29MOFpYQjJscXB4TWRn?oc=5",
-      "category": "jämförelsebolag",
-      "official": false,
-      "signal": "emission"
-    }
-  ],
+  "review_needed": [],
   "emission_detected": [],
   "review_warning": "Detta är en regelstyrd bedömningsmodell, inte ett objektivt förutsagt utfall. Tidsfaktorn uppdateras automatiskt. RSS och officiell presslista bevakas men rubriker kan varken ersätta rapportläsning eller garantera att alla nyheter hittas. Nya villkor, kassavärden och eventuella emissioner måste verifieras mot fullständiga originalbesked innan prognosen omkalibreras.",
   "sources": {
@@ -197,13 +187,13 @@
       "title": "Finansieringshorisonten närmar sig",
       "detail": "Omkring 9.6 månader till modellens konservativa riktmärke 2027-09-30. Det är INTE en verifierad dag då kassan tar slut; bolagets egen prognos och tidsfaktorn är redan inräknade i riskmodellen.",
       "source": "https://mfn.se/a/isofol-medical/isofol-medical-ab-publ-publicerar-delarsrapport-for-januari-september-2026",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "status": "Beräknad från verifierad bolagsprognos",
       "next_step": "Kontrollera ny likviditetsprognos i kommande kvartalsrapport.",
       "category": "runway"
     }
   ],
-  "alerts_checked_at": "2026-12-11T13:08:19+01:00",
+  "alerts_checked_at": "2026-12-12T12:50:11+01:00",
   "alerts_source_status": "flöden kontrollerade, inte heltäckande",
   "price_confirmation": {
     "date": "2026-11-13",
